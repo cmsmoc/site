@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS-DAF-CCROP | Assistente Executivo 1DOC</title>
+    <link rel="canonical" href="https://www.cmsmoc.com/sips/1doc.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.cmsmoc.com/sips/1doc.html">
+    <meta property="og:title" content="Assistente Executivo 1DOC • SS-DAF-CCROP / SIPS">
+    <meta property="og:description" content="Gerador de documentos HTML formatados e validados para o 1Doc (Coordenadoria de Captação de Recursos e Orçamento Público - SMS Montes Claros).">
+    <meta property="og:image" content="https://www.cmsmoc.com/sips/thumb_1doc.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.cmsmoc.com/sips/1doc.html">
+    <meta name="twitter:title" content="Assistente Executivo 1DOC • SS-DAF-CCROP / SIPS">
+    <meta name="twitter:description" content="Gerador de documentos HTML formatados e validados para o 1Doc (Coordenadoria de Captação de Recursos e Orçamento Público - SMS Montes Claros).">
+    <meta name="twitter:image" content="https://www.cmsmoc.com/sips/thumb_1doc.webp">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap');
+
+        :root {
+            --navy: #1a3644;
+            --navy-deep: #021D4D;
+            --navy-mid: #003366;
+            --teal: #13898c;
+            --teal-light: #4da6a9;
+            --gold: #eab338;
+            --bg: #f0f5f7;
+            --surface-ice: #f4f8f9;
+            --mint: #e3f1f3;
+            --cream: #fef9e7;
+            --card: #ffffff;
+            --border: #cbd5e1;
+            --border-teal: #b6ced2;
+            --text: #1f2937;
+            --muted: #475569;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--navy);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Faixa Tricolor Institucional */
+        .tricolor-bar {
+            height: 4px;
+            width: 100%;
+            background: linear-gradient(to right, #eab338 33.3%, #13898c 33.3% 66.6%, #1a3644 66.6%);
+            flex-shrink: 0;
+        }
+
+        /* Cabeçalho Institucional (Modelo Robusto #1a3644 + Borda #13898c) */
+        header {
+            background-color: var(--navy);
+            color: #ffffff;
+            border-bottom: 4px solid var(--teal);
+            box-shadow: 0 4px 14px rgba(26, 54, 68, 0.22);
+            z-index: 25;
+            flex-shrink: 0;
+        }
+
+        .header-inner {
+            max-width: 1460px;
+            margin: 0 auto;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-logo-box {
+            background: rgba(255, 255, 255, 0.10);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 12px;
+            padding: 6px 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .brand-div {
+            width: 1px;
+            height: 28px;
+            background: rgba(255, 255, 255, 0.22);
+        }
+
+        .brand-title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .gold-pill {
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 10px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            white-space: nowrap;
+        }
+
+        .brand h1 {
+            margin: 0;
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+        }
+
+        .brand p {
+            margin: 2px 0 0 0;
+            font-size: 12px;
+            color: #9ed7d9;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            border: none;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: all 0.15s ease;
+        }
+
+        .btn-tutorial {
+            background: rgba(234, 179, 56, 0.15);
+            color: #fef3c7;
+            border: 1px solid rgba(234, 179, 56, 0.72);
+            padding: 9px 13px;
+            font-size: 12.5px;
+        }
+        .btn-tutorial:hover { background: rgba(234, 179, 56, 0.28); }
+
+        .btn-download {
+            background: rgba(255, 255, 255, 0.11);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.34);
+            padding: 9px 13px;
+            font-size: 12.5px;
+            white-space: nowrap;
+        }
+        .btn-download:hover { background: rgba(255, 255, 255, 0.22); border-color: var(--gold); color: #fef9e7; }
+
+        .btn-clear-top {
+            background: #dc2626;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 9px 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+        }
+        .btn-clear-top:hover { background: #b91c1c; }
+
+        .btn-generate {
+            background-color: var(--teal);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            padding: 10px 20px;
+            font-size: 13.5px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+        }
+        .btn-generate:hover { background-color: #0f7073; }
+
+        /* Main Workspace */
+        main {
+            flex: 1;
+            min-height: 0;
+            max-width: 1460px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 12px 18px;
+            display: flex;
+            gap: 16px;
+            overflow: hidden;
+        }
+
+        .pane-editor {
+            flex: 2;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            box-shadow: 0 2px 10px rgba(26, 54, 68, 0.06);
+            overflow: hidden;
+        }
+
+        .pane-output {
+            flex: 1;
+            min-width: 320px;
+            max-width: 430px;
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            box-shadow: 0 2px 10px rgba(26, 54, 68, 0.06);
+            overflow: hidden;
+        }
+
+        /* Abas e Seletor de Assinatura */
+        .tabs-row {
+            background: var(--surface-ice);
+            border-bottom: 1px solid var(--border);
+            padding: 7px 14px 0 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .tabs-group {
+            display: flex;
+            gap: 4px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            border-bottom: none;
+            padding: 7px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--muted);
+            border-radius: 9px 9px 0 0;
+            cursor: pointer;
+        }
+
+        .tab-btn.active {
+            background: #ffffff;
+            color: var(--navy);
+            border-color: var(--border);
+            margin-bottom: -1px;
+            padding-bottom: 8px;
+        }
+
+        .sig-control {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: var(--muted);
+            padding-bottom: 6px;
+        }
+
+        .sig-control select {
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 4px 8px;
+            font-size: 12px;
+            color: var(--navy);
+            background: #ffffff;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Faixa de Modelos (4 Principais + Dropdown Extras) */
+        .templates-bar {
+            background: var(--mint);
+            border-bottom: 1px solid var(--border-teal);
+            padding: 6px 10px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        .templates-label {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--navy);
+            margin-right: 1px;
+            white-space: nowrap;
+        }
+
+        .tpl-btn {
+            background: #ffffff;
+            border: 1px solid #9ec2c7;
+            color: var(--navy);
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 7.5px;
+            border-radius: 7px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .tpl-btn:hover { border-color: var(--teal); background: #f8fcfc; }
+        .tpl-btn.active-tpl {
+            background: var(--navy);
+            color: #ffffff;
+            border-color: var(--navy);
+        }
+
+        .extras-drop {
+            position: relative;
+            margin-left: auto;
+        }
+
+        .extras-btn {
+            background: var(--navy-mid);
+            color: #ffffff;
+            border: 1px solid var(--navy-mid);
+        }
+        .extras-btn:hover { background: var(--teal); border-color: var(--teal); color: #ffffff; }
+        .extras-btn.active-tpl { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+
+        .dropdown-menu {
+            position: absolute;
+            right: 0;
+            top: calc(100% + 4px);
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            box-shadow: 0 14px 28px rgba(2, 29, 77, 0.20);
+            padding: 6px;
+            z-index: 55;
+        }
+
+        .extras-menu { width: 285px; }
+        .logo-menu { width: 310px; max-height: 70vh; overflow-y: auto; }
+
+        .menu-heading {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--muted);
+            padding: 5px 8px 3px 8px;
+        }
+
+        .menu-opt {
+            width: 100%;
+            border: 1px solid transparent;
+            background: #ffffff;
+            border-radius: 7px;
+            padding: 6px 9px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            cursor: pointer;
+            text-align: left;
+            font-family: inherit;
+            font-size: 12px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+        .menu-opt:hover { background: var(--mint); border-color: var(--border-teal); }
+        .menu-opt.active-opt { background: var(--navy); color: #ffffff; }
+        .menu-opt.dark-opt { background: var(--navy); color: #ffffff; margin-top: 3px; }
+        .menu-opt.dark-opt:hover { background: var(--navy-deep); }
+
+        .logo-thumb {
+            height: 24px;
+            width: 72px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+        .svg-thumb-box {
+            height: 24px;
+            width: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* Toolbar */
+        #toolbar {
+            background: #ffffff;
+            border-bottom: 1px solid var(--border);
+            padding: 5px 12px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 3px;
+        }
+
+        .tb-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            padding: 4px 5.5px;
+            font-size: 12px;
+            color: var(--text);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .tb-btn:hover { background: var(--surface-ice); }
+        .tb-btn.tb-active { background: var(--mint); color: var(--teal); border-color: var(--border-teal); }
+
+        .tb-sep {
+            width: 1px;
+            height: 18px;
+            background: var(--border);
+            margin: 0 2px;
+        }
+
+        .tb-select {
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 3px 6px;
+            font-size: 12px;
+            color: var(--navy);
+            background: #ffffff;
+            cursor: pointer;
+        }
+
+        .tb-group-label {
+            font-size: 11px;
+            color: var(--muted);
+            font-weight: 600;
+            margin-right: 1px;
+            white-space: nowrap;
+        }
+
+        .swatch {
+            width: 18px;
+            height: 18px;
+            border-radius: 4px;
+            border: 1px solid rgba(0, 0, 0, 0.22);
+            cursor: pointer;
+            padding: 0;
+        }
+
+        input[type="color"] {
+            -webkit-appearance: none;
+            border: 1px solid var(--border);
+            width: 21px;
+            height: 21px;
+            border-radius: 4px;
+            cursor: pointer;
+            padding: 0;
+            background: transparent;
+        }
+        input[type="color"]::-webkit-color-swatch-wrapper { padding: 1px; }
+        input[type="color"]::-webkit-color-swatch { border: none; border-radius: 2px; }
+
+        /* Barra Bloquinhos */
+        .snippets-bar {
+            background: var(--surface-ice);
+            border-bottom: 1px solid var(--border);
+            padding: 5px 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 3px;
+            position: relative;
+        }
+
+        .snippets-label {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--teal);
+            margin-right: 1px;
+            white-space: nowrap;
+        }
+
+        .snip-btn {
+            background: #ffffff;
+            border: 1px solid var(--border-teal);
+            border-radius: 6px;
+            padding: 3px 5.5px;
+            font-size: 10.5px;
+            font-weight: 600;
+            color: var(--navy);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+        .snip-btn:hover { background: var(--mint); border-color: var(--teal); }
+
+        .snip-right-group {
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .logo-drop, .exec-drop { position: relative; }
+
+        .exec-drop-btn {
+            background: #ffffff;
+            border: 1px solid var(--teal);
+            color: var(--navy);
+        }
+        .exec-drop-btn:hover { background: var(--teal); color: #ffffff; }
+
+        .logo-drop-btn {
+            background: var(--navy);
+            color: #ffffff;
+            border: 1px solid var(--navy);
+        }
+        .logo-drop-btn:hover { background: var(--teal); border-color: var(--teal); color: #ffffff; }
+
+        /* Áreas de Edição */
+        .editor-scroll {
+            flex: 1;
+            min-height: 0;
+            overflow-y: auto;
+            background: var(--surface-ice);
+            padding: 16px;
+        }
+
+        #editor-visual {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 26px 30px;
+            min-height: 100%;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            line-height: 1.55;
+            color: var(--text);
+            box-shadow: 0 1px 4px rgba(26, 54, 68, 0.05);
+        }
+        #editor-visual:focus { outline: 2px solid rgba(19, 137, 140, 0.35); outline-offset: -2px; }
+
+        #editor-html {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 8px;
+            background: var(--navy);
+            color: #a6e3e5;
+            font-family: Consolas, 'Courier New', monospace;
+            font-size: 12.5px;
+            line-height: 1.5;
+            padding: 14px;
+            resize: none;
+        }
+        #editor-html:focus { outline: none; }
+
+        .hidden { display: none !important; }
+
+        /* Coluna Direita: Saída 1DOC */
+        .output-header {
+            background: var(--surface-ice);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .output-title {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .dot-teal {
+            width: 9px;
+            height: 9px;
+            border-radius: 999px;
+            background: var(--teal);
+            display: inline-block;
+        }
+
+        .btn-copy {
+            background: var(--navy);
+            color: #ffffff;
+            font-size: 12px;
+            padding: 7px 13px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+        }
+        .btn-copy:hover { background: var(--teal); }
+
+        .output-body {
+            flex: 1;
+            min-height: 0;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background: #f8fbfc;
+        }
+
+        .quick-steps {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--gold);
+            border-radius: 8px;
+            padding: 9px 11px;
+            font-size: 11.5px;
+            line-height: 1.45;
+            color: var(--navy);
+        }
+        .quick-steps .step-line { margin-bottom: 2px; }
+        .quick-steps .step-line:last-child { margin-bottom: 0; }
+
+        .code-badge {
+            display: inline-block;
+            background: var(--surface-ice);
+            border: 1px solid var(--teal);
+            color: var(--navy);
+            font-family: Consolas, monospace;
+            font-weight: 700;
+            padding: 0 5px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+
+        #validation-badge {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--teal);
+            border-radius: 7px;
+            padding: 5px 10px;
+            font-family: Consolas, 'Courier New', monospace;
+            font-size: 11px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        #output-code {
+            flex: 1;
+            min-height: 0;
+            width: 100%;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-family: Consolas, 'Courier New', monospace;
+            font-size: 11.5px;
+            line-height: 1.45;
+            color: var(--navy);
+            background: #ffffff;
+            resize: none;
+        }
+        #output-code:focus { outline: 2px solid var(--teal); }
+        #output-code.flash-ok { border-color: var(--teal); background: #eff9fa; }
+
+        .contact-mini {
+            font-size: 11px;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+            padding-top: 7px;
+            display: flex;
+            justify-content: space-between;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        /* Modal Tutorial */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 29, 77, 0.58);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 60;
+        }
+
+        .modal-card {
+            background: #ffffff;
+            border-radius: 14px;
+            max-width: 740px;
+            width: 100%;
+            border: 1px solid var(--border);
+            border-top: 6px solid var(--gold);
+            box-shadow: 0 20px 44px rgba(2, 29, 77, 0.28);
+            overflow: hidden;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modal-head {
+            padding: 15px 22px;
+            background: var(--navy);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .modal-head h2 {
+            margin: 0;
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+        }
+        .modal-close {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: #ffffff;
+            width: 30px;
+            height: 30px;
+            border-radius: 7px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        .modal-close:hover { background: rgba(255, 255, 255, 0.28); }
+
+        .modal-content {
+            padding: 20px 22px;
+            overflow-y: auto;
+            background: var(--bg);
+        }
+
+        .tutorial-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .t-step {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-left: 5px solid var(--teal);
+            border-radius: 10px;
+            padding: 12px 14px;
+        }
+        .t-step.gold { border-left-color: var(--gold); }
+        .t-step h3 { margin: 0 0 6px 0; font-size: 13.5px; color: var(--navy); font-weight: 700; }
+        .t-step p { margin: 0; font-size: 12.5px; line-height: 1.5; color: var(--text); }
+
+        .golden-tip {
+            background: var(--cream);
+            border: 1px solid #f0d78c;
+            border-left: 5px solid var(--gold);
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 12.5px;
+            line-height: 1.5;
+            color: #4a370d;
+        }
+
+        .modal-foot {
+            padding: 12px 22px;
+            background: #ffffff;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        /* Toast */
+        #toast {
+            visibility: hidden;
+            min-width: 240px;
+            background-color: var(--navy);
+            color: #ffffff;
+            text-align: center;
+            border-radius: 10px;
+            border-left: 5px solid var(--gold);
+            padding: 11px 16px;
+            position: fixed;
+            z-index: 70;
+            right: 22px;
+            bottom: 18px;
+            font-size: 12.5px;
+            font-weight: 600;
+            box-shadow: 0 8px 20px rgba(2, 29, 77, 0.25);
+            opacity: 0;
+            transition: opacity 0.2s, transform 0.2s;
+            transform: translateY(8px);
+        }
+        #toast.show { visibility: visible; opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 980px) {
+            body { height: auto; overflow: auto; }
+            main { flex-direction: column; overflow: visible; }
+            .pane-output { max-width: none; min-height: 360px; }
+            .tutorial-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tricolor-bar"></div>
+
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <div class="brand-logo-box">
+                    <img src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%204.png" alt="Prefeitura de Montes Claros • Secretaria de Saúde" style="height:34px;width:auto;display:block;">
+                    <div class="brand-div"></div>
+                    <span id="header-sips-badge" title="SIPS — Sistemas de Informação e Planejamento em Saúde"></span>
+                </div>
+                <div>
+                    <div class="brand-title-row">
+                        <span class="gold-pill">SS-DAF-CCROP</span>
+                        <h1>Assistente Executivo 1DOC</h1>
+                    </div>
+                    <p>Coordenadoria de Captação de Recursos e Orçamento Público · Padrão Inline</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button type="button" id="btn-open-tutorial" class="btn btn-tutorial" onclick="openTutorial()">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    Tutorial
+                </button>
+                <button type="button" id="btn-download-html" class="btn btn-download" onclick="baixarVersaoLocal()" title="Baixar este assistente em arquivo HTML único para uso offline no computador">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#eab338" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Baixar HTML
+                </button>
+                <button type="button" id="btn-clear-top" class="btn btn-clear-top" onclick="limparEditor()" title="Limpar documento atual">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>
+                    Limpar
+                </button>
+                <button type="button" id="btn-generate-top" class="btn btn-generate" onclick="converterPara1Doc(false)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#eab338" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    Gerar Código 1DOC
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Coluna Esquerda: Editor -->
+        <section class="pane-editor">
+            <div class="tabs-row">
+                <div class="tabs-group">
+                    <button type="button" id="tab-visual" class="tab-btn active" onclick="switchTab('visual')">Editor Visual</button>
+                    <button type="button" id="tab-html" class="tab-btn" onclick="switchTab('html')">Código Fonte HTML</button>
+                </div>
+
+                <div class="sig-control">
+                    <label for="sigSelect"><strong>Assinatura:</strong></label>
+                    <select id="sigSelect" onchange="if(outputCode.value.trim()) converterPara1Doc(false)">
+                        <option value="damares" selected>Damares G. — Agente Adm. (4371)</option>
+                        <option value="anne">Anne Karoline — Analista Orç. (4934)</option>
+                        <option value="benigno">Benigno Ramon — Téc. Contab. (4371)</option>
+                        <option value="marcia">Márcia Michele — Administradora (4371)</option>
+                        <option value="setor">Institucional SS-DAF-CCROP</option>
+                        <option value="none">Sem assinatura (usar certificado 1Doc)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Barra de Templates (4 Principais + Menu Modelos Extras) -->
+            <div class="templates-bar">
+                <span class="templates-label">Modelos:</span>
+                <button type="button" class="tpl-btn active-tpl" id="tpl-memorando" onclick="insertTemplate('memorando')" title="Memorando / Transposição de Saldos">1. Memorando</button>
+                <button type="button" class="tpl-btn" id="tpl-orcamento" onclick="insertTemplate('orcamento')" title="Informação Técnica Orçamentária (PLOA)">2. Info Orçamentária</button>
+                <button type="button" class="tpl-btn" id="tpl-oficio" onclick="insertTemplate('oficio')">3. Ofício / Ciência</button>
+                <button type="button" class="tpl-btn" id="tpl-comunicado" onclick="insertTemplate('comunicado')">4. Comunicado Etapas</button>
+
+                <div class="extras-drop">
+                    <button type="button" id="btn-extras-menu" class="tpl-btn extras-btn" onclick="toggleMenu('extras-menu', event)" title="Despacho completo, Nota Técnica, CI simples, Encaminhamento e Cartão SIPS">+ Extras (5) ▾</button>
+                    <div id="extras-menu" class="dropdown-menu extras-menu hidden">
+                        <div class="menu-heading">Modelos Complementares</div>
+                        <button type="button" class="menu-opt" id="tpl-despacho" onclick="insertTemplate('despacho')">5. Despacho Orçamentário (Completo)</button>
+                        <button type="button" class="menu-opt" id="tpl-nota" onclick="insertTemplate('nota')">6. Nota Técnica / Parecer</button>
+                        <button type="button" class="menu-opt" id="tpl-ci" onclick="insertTemplate('ci')">7. Memorando Simples (CI)</button>
+                        <button type="button" class="menu-opt" id="tpl-encaminhamento" onclick="insertTemplate('encaminhamento')">8. Encaminhamento c/ Citação</button>
+                        <button type="button" class="menu-opt" id="tpl-sips" onclick="insertTemplate('sips')">9. Canais de Contato SIPS (Slide 19)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra de Formatação -->
+            <div id="toolbar">
+                <button type="button" id="btn-bold" class="tb-btn" onclick="format('bold')" title="Negrito (Ctrl+B)"><b>B</b></button>
+                <button type="button" id="btn-italic" class="tb-btn" onclick="format('italic')" title="Itálico (Ctrl+I)"><i>I</i></button>
+                <button type="button" id="btn-underline" class="tb-btn" onclick="format('underline')" title="Sublinhado (Ctrl+U)"><u>U</u></button>
+                <button type="button" class="tb-btn" onclick="format('strikeThrough')" title="Tachado"><s>S</s></button>
+
+                <span class="tb-sep"></span>
+
+                <button type="button" class="tb-btn" onclick="format('justifyLeft')" title="Alinhar à esquerda">Esq</button>
+                <button type="button" class="tb-btn" onclick="format('justifyCenter')" title="Centralizar">Cen</button>
+                <button type="button" class="tb-btn" onclick="format('justifyRight')" title="Alinhar à direita">Dir</button>
+                <button type="button" class="tb-btn" onclick="format('justifyFull')" title="Justificar">Just</button>
+
+                <span class="tb-sep"></span>
+
+                <button type="button" class="tb-btn" onclick="format('insertUnorderedList')" title="Lista com marcadores">• Lista</button>
+                <button type="button" class="tb-btn" onclick="format('insertOrderedList')" title="Lista numerada">1.</button>
+
+                <span class="tb-sep"></span>
+
+                <select id="fontSizeSelect" onchange="applyFontSize(this.value)" class="tb-select" title="Tamanho da Fonte" style="max-width:66px;">
+                    <option value="">Tam.</option>
+                    <option value="2">11px</option>
+                    <option value="3">13px</option>
+                    <option value="4">14px</option>
+                    <option value="5">18px</option>
+                    <option value="6">24px</option>
+                </select>
+
+                <span class="tb-sep"></span>
+
+                <span class="tb-group-label" title="Selecione um texto e clique numa cor">Texto:</span>
+                <button type="button" class="swatch" style="background:#1a3644;" title="Marinho CCROP (#1a3644)" onclick="applyColor('#1a3644')"></button>
+                <button type="button" class="swatch" style="background:#003366;" title="Azul Institucional (#003366)" onclick="applyColor('#003366')"></button>
+                <button type="button" class="swatch" style="background:#13898c;" title="Teal Ação (#13898c)" onclick="applyColor('#13898c')"></button>
+                <button type="button" class="swatch" style="background:#b45309;" title="Mostarda Escuro (#b45309)" onclick="applyColor('#b45309')"></button>
+                <button type="button" class="swatch" style="background:#1f2937;" title="Grafite (#1f2937)" onclick="applyColor('#1f2937')"></button>
+                <input type="color" id="foreColorPicker" value="#1a3644" title="Escolher outra cor de texto">
+
+                <span class="tb-sep"></span>
+
+                <span class="tb-group-label" title="Selecione um texto para marca-texto">Realce:</span>
+                <button type="button" class="swatch" style="background:#fef3c7;" title="Realce Ouro Suave" onclick="applyHilite('#fef3c7')"></button>
+                <button type="button" class="swatch" style="background:#e3f1f3;" title="Realce Teal Suave" onclick="applyHilite('#e3f1f3')"></button>
+                <button type="button" class="tb-btn" style="font-size:11px;padding:3px 5px;" onclick="applyHilite('transparent')" title="Remover marca-texto">× Cor</button>
+                <input type="color" id="hiliteColorPicker" value="#fef3c7" title="Escolher outra cor de realce">
+            </div>
+
+            <!-- Barra de Bloquinhos Modulares -->
+            <div class="snippets-bar">
+                <span class="snippets-label">Blocos:</span>
+                <button type="button" class="snip-btn" onclick="insertSnippet('despacho')" title="Despacho rápido padrão 1Doc">+ Despacho</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('ficha')" title="Quadro de Dotação / Fonte / Valor">+ Ficha</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('custeioCapital')" title="2 cartões lado a lado: Custeio e Capital">+ Cust./Cap.</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('cartaoValor')" title="Cartão escuro destaque de valor">+ Valor</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('callout')" title="Caixa de destaque teal">+ Destaque</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('alerta')" title="Caixa âmbar de prazo/ressalva">+ Alerta</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('anexos')" title="Bloco creme para listar anexos">+ Anexos</button>
+                <button type="button" class="snip-btn" onclick="insertSnippet('tabela')" title="Tabela orçamentária QDD">+ Tabela</button>
+
+                <div class="snip-right-group">
+                    <div class="exec-drop">
+                        <button type="button" id="btn-exec-menu" class="snip-btn exec-drop-btn" onclick="toggleMenu('exec-menu', event)" title="Mais blocos executivos (KPIs, SIPS, Cabeçalho Tricolor)">+ Exec. ▾</button>
+                        <div id="exec-menu" class="dropdown-menu extras-menu hidden">
+                            <div class="menu-heading">Blocos Avançados</div>
+                            <button type="button" class="menu-opt" onclick="insertSnippet('cardSips')">Cartão Canais SIPS (Slide 19 c/ SVG)</button>
+                            <button type="button" class="menu-opt" onclick="insertSnippet('cabTricolor')">Cabeçalho SMS + Faixa Tricolor</button>
+                            <button type="button" class="menu-opt" onclick="insertSnippet('kpis3')">Cards KPIs 3 Colunas</button>
+                            <button type="button" class="menu-opt" onclick="insertSnippet('calloutOk')">Parecer Favorável (Verde)</button>
+                            <button type="button" class="menu-opt" onclick="insertSnippet('calloutInfo')">Observação Técnica (Azul)</button>
+                            <button type="button" class="menu-opt" onclick="insertSnippet('linha')">Linha Divisória Horizontal</button>
+                        </div>
+                    </div>
+
+                    <div class="logo-drop">
+                        <button type="button" id="btn-logo-menu" class="snip-btn logo-drop-btn" onclick="toggleMenu('logo-menu', event)" title="Inserir logotipo SIPS (.webp ou SVG) e Prefeitura/SMS">+ Logo/SIPS ▾</button>
+                        <div id="logo-menu" class="dropdown-menu logo-menu hidden">
+                            <div class="menu-heading">Logotipo SIPS • Imagem WebP (Recomendado 1Doc)</div>
+                            <button type="button" class="menu-opt" onclick="insertLogo('sipsWebp')">
+                                <span class="svg-thumb-box" id="thumb-sips-webp"></span>
+                                <span>SIPS • WebP Hospedado (cmsmoc.com)</span>
+                            </button>
+                            <button type="button" class="menu-opt dark-opt" onclick="insertLogo('sipsWebpClara')">
+                                <span class="svg-thumb-box" id="thumb-sips-webp-light"></span>
+                                <span>SIPS Claro • WebP (fundo escuro)</span>
+                            </button>
+                            <div class="menu-heading" style="margin-top:4px;border-top:1px solid #e2e8f0;">Logotipo SIPS • Teste Vetorial SVG</div>
+                            <button type="button" class="menu-opt" onclick="insertLogo('sipsSvg')">
+                                <span class="svg-thumb-box" id="thumb-sips-svg"></span>
+                                <span>SIPS • SVG Direto (&lt;svg&gt; inline)</span>
+                            </button>
+                            <button type="button" class="menu-opt" onclick="insertLogo('sipsDataUri')">
+                                <span class="svg-thumb-box" id="thumb-sips-uri"></span>
+                                <span>SIPS • SVG em &lt;img&gt; (data-URI)</span>
+                            </button>
+                            <button type="button" class="menu-opt dark-opt" onclick="insertLogo('sipsLight')">
+                                <span class="svg-thumb-box" id="thumb-sips-light"></span>
+                                <span>SIPS • SVG Claro (fundo escuro)</span>
+                            </button>
+                            <div class="menu-heading" style="margin-top:4px;border-top:1px solid #e2e8f0;">Brasões Oficiais Prefeitura / SMS (PNG)</div>
+                            <button type="button" class="menu-opt" onclick="insertLogo('azul')">
+                                <img class="logo-thumb" src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%202.png" alt="Logo Azul">
+                                <span>Horizontal Azul (SMS + SUS)</span>
+                            </button>
+                            <button type="button" class="menu-opt" onclick="insertLogo('preta')">
+                                <img class="logo-thumb" src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%203.png" alt="Logo Preta">
+                                <span>Horizontal Preta (P&amp;B / Impressão)</span>
+                            </button>
+                            <button type="button" class="menu-opt" onclick="insertLogo('vertical')">
+                                <img class="logo-thumb" src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logo%20Governo%20-%20Secretaria%20de%20Sa%C3%BAde%20-%207.png" alt="Logo Vertical">
+                                <span>Vertical Prefeitura + Saúde</span>
+                            </button>
+                            <button type="button" class="menu-opt dark-opt" onclick="insertLogo('branca')">
+                                <img class="logo-thumb" src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%204.png" alt="Logo Branca">
+                                <span>Horizontal Branca (fundo escuro)</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="editor-scroll">
+                <div id="editor-visual" contenteditable="true"></div>
+                <textarea id="editor-html" class="hidden" spellcheck="false"></textarea>
+            </div>
+        </section>
+
+        <!-- Coluna Direita: Saída 1DOC -->
+        <aside class="pane-output">
+            <div class="output-header">
+                <span class="output-title">
+                    <span class="dot-teal"></span> Código Final (1DOC)
+                </span>
+                <button type="button" id="btn-copy" class="btn btn-copy" onclick="copiarCodigo()">Copiar Código</button>
+            </div>
+
+            <div class="output-body">
+                <div class="quick-steps">
+                    <div class="step-line"><strong>1.</strong> Escolha um template ou bloquinho e edite os campos.</div>
+                    <div class="step-line"><strong>2.</strong> Clique em <strong>Gerar Código 1DOC</strong> e depois em <strong>Copiar Código</strong>.</div>
+                    <div class="step-line"><strong>3.</strong> No 1Doc, clique no botão <span class="code-badge">&lt; &gt;</span>, cole (<code>Ctrl+V</code>) e confirme.</div>
+                </div>
+
+                <div id="validation-badge">Validado 1DOC: 0 classes · 0 &lt;style&gt; · 0 chars</div>
+
+                <textarea id="output-code" readonly placeholder="Clique em 'Gerar Código 1DOC' para gerar o HTML limpo pronto para colar no 1Doc..."></textarea>
+
+                <div class="contact-mini">
+                    <span><strong>SS-DAF-CCROP</strong> · SIPS</span>
+                    <span>(38) 2211-4371 / 2211-4934 • smsmocprojetos@montesclaros.mg.gov.br</span>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Modal Tutorial -->
+    <div id="tutorial-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="tutorial-title">
+        <div class="modal-card">
+            <div class="modal-head">
+                <h2 id="tutorial-title">Como usar o Assistente 1DOC em 4 passos</h2>
+                <button type="button" class="modal-close" onclick="closeTutorial()" aria-label="Fechar tutorial">&times;</button>
+            </div>
+            <div class="modal-content">
+                <div class="tutorial-grid">
+                    <div class="t-step">
+                        <h3>1. Escolha o Template (9 modelos prontos)</h3>
+                        <p>Use os <strong>4 templates principais</strong> na faixa superior ou abra <strong>+ Modelos Extras (5)</strong> para despachos completos, notas técnicas, CI simples e o cartão SIPS.</p>
+                    </div>
+                    <div class="t-step gold">
+                        <h3>2. Pinte textos ou insira Bloquinhos</h3>
+                        <p>Para mudar a cor, <strong>selecione o texto primeiro</strong> e use <strong>Texto:</strong> ou <strong>Realce:</strong>. Use <strong>Bloquinhos</strong> e <strong>+ Executivos</strong> para montar quadros em 1 clique.</p>
+                    </div>
+                    <div class="t-step">
+                        <h3>3. Logos SIPS (.webp / SVG) &amp; Offline</h3>
+                        <p>Os modelos usam <strong>WebP hospedado</strong> em <code>cmsmoc.com/sips</code> (compatível com o 1Doc); opções SVG seguem em <strong>+ Logo/SIPS</strong>. Use <strong>Baixar HTML</strong> no topo para salvar cópia offline.</p>
+                    </div>
+                    <div class="t-step gold">
+                        <h3>4. Cole no botão &lt; &gt; do 1Doc</h3>
+                        <p>Escolha a <strong>Assinatura</strong> (padrão <em>Damares G.</em>), clique em <strong>Gerar Código 1DOC</strong> → <strong>Copiar Código</strong> e cole dentro de <strong>&lt; &gt; (Código-fonte)</strong> no 1Doc.</p>
+                    </div>
+                </div>
+
+                <div class="golden-tip">
+                    <strong>Por que colar no botão &lt; &gt; em vez de colar direto no texto?</strong><br>
+                    Colando no código-fonte <strong>&lt; &gt;</strong>, o 1Doc preserva exatamente tabelas QDD, caixas coloridas, faixas tricolores e vetores SIPS — garantindo aparência limpa também ao exportar o processo em PDF.
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button type="button" class="btn btn-generate" onclick="closeTutorial()">Entendi, voltar ao Editor</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast"></div>
+
+    <script>
+        var editorVisual = document.getElementById('editor-visual');
+        var editorHtml = document.getElementById('editor-html');
+        var outputCode = document.getElementById('output-code');
+        var toolbar = document.getElementById('toolbar');
+        var sigSelect = document.getElementById('sigSelect');
+        var validationBadge = document.getElementById('validation-badge');
+
+        // ===================================================================
+        // VETORIZAÇÃO FIEL DO LOGO SIPS (CAIXAS E CAMINHOS ÚNICOS - ZERO DUPLICAÇÃO)
+        // ===================================================================
+        var SIPS_NAVY_PATH = 'M57.8,81.0Q63.3,70.0 56.2,74.5Q49.0,79.0 42.8,86.2Q36.7,93.3 38.3,99.2Q40.0,105.0 45.2,112.5Q50.3,120.0 50.3,110.3Q50.3,100.7 51.3,96.3Q52.3,92.0 57.8,81.0ZM24.5,71.5Q19.3,69.3 13.7,77.8Q8.0,86.3 5.5,93.7Q3.0,101.0 2.5,108.7Q2.0,116.3 4.0,125.5Q6.0,134.7 10.0,142.5Q14.0,150.3 20.0,157.7Q26.0,165.0 36.5,173.7Q47.0,182.3 58.3,189.3Q69.7,196.3 72.8,200.2Q76.0,204.0 76.0,206.0Q76.0,208.0 73.7,211.0Q71.3,214.0 66.8,217.0Q62.3,220.0 56.7,222.3Q51.0,224.7 66.3,224.5Q81.7,224.3 95.0,218.7Q108.3,213.0 116.2,208.0Q124.0,203.0 123.2,195.8Q122.3,188.7 117.3,180.3Q112.3,172.0 104.8,165.3Q97.3,158.7 76.7,146.3Q56.0,134.0 47.5,125.7Q39.0,117.3 35.7,111.8Q32.3,106.3 30.3,100.3Q28.3,94.3 28.2,88.2Q28.0,82.0 28.8,77.8Q29.7,73.7 24.5,71.5ZM35.2,30.7Q31.7,30.3 27.3,31.8Q23.0,33.3 21.0,35.2Q19.0,37.0 17.0,41.0Q15.0,45.0 15.0,48.7Q15.0,52.3 18.0,57.3Q21.0,62.3 23.8,63.8Q26.7,65.3 30.7,65.8Q34.7,66.3 37.8,65.3Q41.0,64.3 44.5,61.5Q48.0,58.7 49.2,56.7Q50.3,54.7 50.8,50.7Q51.3,46.7 50.3,43.3Q49.3,40.0 47.0,37.2Q44.7,34.3 41.7,32.7Q38.7,31.0 35.2,30.7Z';
+        var SIPS_TEAL_PATH = 'M94.0,54.0Q89.0,55.0 80.3,62.5Q71.7,70.0 67.8,76.3Q64.0,82.7 62.0,88.2Q60.0,93.7 61.3,94.2Q62.7,94.7 67.0,92.3Q71.3,90.0 77.3,88.3Q83.3,86.7 92.8,87.0Q102.3,87.3 110.0,90.7Q117.7,94.0 123.3,99.5Q129.0,105.0 133.0,111.2Q137.0,117.3 139.0,123.2Q141.0,129.0 141.5,134.7Q142.0,140.3 140.8,154.8Q139.7,169.3 135.2,182.7Q130.7,196.0 131.8,196.2Q133.0,196.3 145.7,183.2Q158.3,170.0 165.3,158.3Q172.3,146.7 176.2,133.3Q180.0,120.0 178.8,107.3Q177.7,94.7 174.8,88.2Q172.0,81.7 167.7,76.2Q163.3,70.7 157.8,73.3Q152.3,76.0 148.5,75.8Q144.7,75.7 140.5,73.7Q136.3,71.7 129.5,66.0Q122.7,60.3 116.7,57.7Q110.7,55.0 104.8,54.0Q99.0,53.0 94.0,54.0ZM153.8,32.3Q148.3,31.0 144.8,31.8Q141.3,32.7 138.7,34.8Q136.0,37.0 134.3,41.0Q132.7,45.0 132.7,48.5Q132.7,52.0 134.8,56.2Q137.0,60.3 140.2,62.3Q143.3,64.3 147.0,65.0Q150.7,65.7 154.7,64.7Q158.7,63.7 160.7,62.0Q162.7,60.3 164.7,56.8Q166.7,53.3 166.8,48.7Q167.0,44.0 165.3,40.7Q163.7,37.3 161.5,35.5Q159.3,33.7 153.8,32.3ZM91.7,2.3Q88.3,2.7 85.5,3.8Q82.7,5.0 79.5,8.0Q76.3,11.0 74.8,15.5Q73.3,20.0 73.5,23.8Q73.7,27.7 75.3,31.5Q77.0,35.3 80.3,38.0Q83.7,40.7 86.8,41.7Q90.0,42.7 95.7,42.3Q101.3,42.0 106.0,38.2Q110.7,34.3 112.3,31.0Q114.0,27.7 114.2,22.8Q114.3,18.0 111.8,13.5Q109.3,9.0 106.5,6.7Q103.7,4.3 99.3,3.2Q95.0,2.0 91.7,2.3Z';
+
+        function buildSipsSvg(variant, widthPx) {
+            var isLight = variant === 'light' || variant === 'emblemLight';
+            var mainHex = isLight ? '#FFFFFF' : '#021D4D';
+            var tealHex = isLight ? '#4da6a9' : '#13898c';
+            var subHex = isLight ? '#e3f1f3' : '#021D4D';
+
+            if (variant === 'emblemLight' || variant === 'emblemColor') {
+                return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 231" style="width:' + widthPx + 'px;max-width:100%;height:auto;display:block;" role="img" aria-label="SIPS">' +
+                    '<path fill="' + mainHex + '" fill-rule="evenodd" d="' + SIPS_NAVY_PATH + '"/>' +
+                    '<path fill="' + tealHex + '" fill-rule="evenodd" d="' + SIPS_TEAL_PATH + '"/>' +
+                    '</svg>';
+            }
+
+            return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 292" style="width:' + widthPx + 'px;max-width:100%;height:auto;display:block;" role="img" aria-label="SIPS - Sistemas de Informação e Planejamento em Saúde">' +
+                '<path fill="' + mainHex + '" fill-rule="evenodd" d="' + SIPS_NAVY_PATH + '"/>' +
+                '<path fill="' + tealHex + '" fill-rule="evenodd" d="' + SIPS_TEAL_PATH + '"/>' +
+                '<text x="212" y="182" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="146" letter-spacing="-2" fill="' + mainHex + '">SIPS</text>' +
+                '<text x="196" y="232" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27.5" fill="' + subHex + '">Sistemas de Informação</text>' +
+                '<text x="196" y="268" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="27.5" fill="' + subHex + '">e Planejamento em Saúde</text>' +
+                '</svg>';
+        }
+
+        function buildSipsDataUriImg(variant, widthPx) {
+            var rawSvg = buildSipsSvg(variant, widthPx);
+            var encoded = btoa(unescape(encodeURIComponent(rawSvg)));
+            return '<img src="data:image/svg+xml;base64,' + encoded + '" alt="SIPS — Sistemas de Informação e Planejamento em Saúde" style="width:' + widthPx + 'px;max-width:100%;height:auto;display:block;border:0;">';
+        }
+
+        // ===================================================================
+        // LOGOTIPOS OFICIAIS (PREFEITURA / SMS PNG + SIPS SVG)
+        // ===================================================================
+        var LOGOS = {
+            azul: { url: 'https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%202.png', width: 235, alt: 'Prefeitura de Montes Claros • Secretaria de Saúde' },
+            preta: { url: 'https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%203.png', width: 235, alt: 'Prefeitura de Montes Claros • Secretaria de Saúde' },
+            branca: { url: 'https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%204.png', width: 225, alt: 'Prefeitura de Montes Claros • Secretaria de Saúde' },
+            vertical: { url: 'https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logo%20Governo%20-%20Secretaria%20de%20Sa%C3%BAde%20-%207.png', width: 76, alt: 'Prefeitura de Montes Claros • Secretaria de Saúde' },
+            sipsWebp: { url: 'https://www.cmsmoc.com/sips/sips-logo.webp', width: 190, alt: 'SIPS — Sistemas de Informação e Planejamento em Saúde' },
+            sipsWebpClara: { url: 'https://www.cmsmoc.com/sips/sips-logo-clara.webp', width: 155, alt: 'SIPS — Sistemas de Informação e Planejamento em Saúde' }
+        };
+
+        // ===================================================================
+        // ASSINATURAS DA EQUIPE SS-DAF-CCROP (100% INLINE)
+        // ===================================================================
+        function buildSig(nome, cargo, ramal) {
+            return '<div style="margin-top:26px;padding-top:14px;border-top:2px solid #cbd5e1;font-family:Arial,Helvetica,sans-serif;color:#1a3644;">' +
+                '<p style="margin:0 0 2px 0;font-size:14px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">' + nome + '</p>' +
+                '<p style="margin:0 0 2px 0;font-size:12px;color:#13898c;font-weight:bold;text-align:left;text-indent:0;">' + cargo + ' • Coordenadoria de Captação de Recursos e Orçamento Público (SS-DAF-CCROP)</p>' +
+                '<p style="margin:0;font-size:11.5px;color:#475569;text-align:left;text-indent:0;">Diretoria Administrativa e Financeira • Secretaria Municipal de Saúde • (38) ' + ramal + '</p>' +
+                '</div>';
+        }
+
+        var ASSINATURAS = {
+            damares: buildSig('Damares G.', 'Agente Administrativo', '2211-4371'),
+            anne: buildSig('Anne Karoline Ribeiro Antunes Gherardi', 'Analista de Planejamento e Orçamento Público', '2211-4934'),
+            benigno: buildSig('Benigno Ramon Ferreira Santos', 'Técnico em Contabilidade', '2211-4371'),
+            marcia: buildSig('Márcia Michele de Souza', 'Administradora', '2211-4371'),
+            setor: '<div style="margin-top:26px;padding:12px 14px;background-color:#e3f1f3;border-left:4px solid #13898c;font-family:Arial,Helvetica,sans-serif;color:#1a3644;">' +
+                '<p style="margin:0 0 2px 0;font-size:12.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">SS-DAF-CCROP — Coordenadoria de Captação de Recursos e Orçamento Público</p>' +
+                '<p style="margin:0;font-size:11.5px;color:#475569;text-align:left;text-indent:0;">Secretaria Municipal de Saúde de Montes Claros/MG • Tels.: (38) 2211-4371 / 2211-4934 • smsmocprojetos@montesclaros.mg.gov.br</p>' +
+                '</div>',
+            none: ''
+        };
+
+        // ===================================================================
+        // COMPONENTES REUTILIZÁVEIS (PALETA VIVA #1a3644 / #003366 / #13898c / #eab338 / #f4f8f9)
+        // ===================================================================
+        function buildCabecalhoTricolor(eyebrow, titulo, subtitulo) {
+            return '<table style="width:100%;border-collapse:collapse;margin-bottom:6px;"><tr>' +
+                '<td style="width:33.3%;height:4px;background-color:#eab338;padding:0;font-size:0;line-height:0;">&nbsp;</td>' +
+                '<td style="width:33.3%;height:4px;background-color:#13898c;padding:0;font-size:0;line-height:0;">&nbsp;</td>' +
+                '<td style="width:33.4%;height:4px;background-color:#1a3644;padding:0;font-size:0;line-height:0;">&nbsp;</td>' +
+                '</tr></table>' +
+                '<table style="width:100%;border-collapse:collapse;background-color:#f4f8f9;border-bottom:3px solid #13898c;margin-bottom:16px;">' +
+                '<tr><td style="padding:12px 14px;text-align:left;vertical-align:middle;">' +
+                    '<img src="' + LOGOS.azul.url + '" alt="' + LOGOS.azul.alt + '" style="height:38px;border:0;display:block;">' +
+                '</td><td style="padding:12px 14px;text-align:right;vertical-align:middle;">' +
+                    '<img src="' + LOGOS.vertical.url + '" alt="' + LOGOS.vertical.alt + '" style="height:44px;border:0;display:inline-block;">' +
+                '</td></tr>' +
+                '<tr><td colspan="2" style="padding:4px 14px 14px 14px;font-family:Arial,Helvetica,sans-serif;text-align:left;">' +
+                    '<p style="margin:0 0 4px 0;font-size:10px;font-weight:bold;letter-spacing:1.3px;text-transform:uppercase;color:#13898c;text-align:left;text-indent:0;">' + eyebrow + '</p>' +
+                    '<p style="margin:0 0 3px 0;font-size:17px;font-weight:bold;color:#1a3644;line-height:1.25;text-align:left;text-indent:0;">' + titulo + '</p>' +
+                    '<p style="margin:0;font-size:12px;color:#475569;text-align:left;text-indent:0;">' + subtitulo + '</p>' +
+                '</td></tr></table>';
+        }
+
+        function buildFichaMetadados() {
+            return '<table style="width:100%;border-collapse:collapse;border:1px solid #cbd5e1;margin:0 0 14px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.45;color:#1f2937;">' +
+                '<tr><td style="width:140px;padding:7px 12px;border:1px solid #cbd5e1;background-color:#f4f8f9;font-weight:bold;color:#1a3644;font-size:11px;text-transform:uppercase;">PROCESSO / MEMO</td><td style="padding:7px 12px;border:1px solid #cbd5e1;background-color:#ffffff;"><strong>Memorando nº 000/2026</strong> · Referência: [Inserir nº do Processo ou Demanda]</td></tr>' +
+                '<tr><td style="width:140px;padding:7px 12px;border:1px solid #cbd5e1;background-color:#f4f8f9;font-weight:bold;color:#1a3644;font-size:11px;text-transform:uppercase;">SETOR ORIGEM</td><td style="padding:7px 12px;border:1px solid #cbd5e1;background-color:#f8fafc;">Coordenadoria de Captação de Recursos e Orçamento Público (<strong>SS-DAF-CCROP</strong>)</td></tr>' +
+                '<tr><td style="width:140px;padding:7px 12px;border:1px solid #cbd5e1;background-color:#f4f8f9;font-weight:bold;color:#1a3644;font-size:11px;text-transform:uppercase;">DESTINO</td><td style="padding:7px 12px;border:1px solid #cbd5e1;background-color:#ffffff;">[Diretoria Administrativa e Financeira (SS-DAF) / Setor Solicitante]</td></tr>' +
+                '</table>';
+        }
+
+        function buildCardsKPI3() {
+            return '<table style="width:100%;border-collapse:separate;border-spacing:8px 0;margin:0 -8px 14px -8px;font-family:Arial,Helvetica,sans-serif;"><tr>' +
+                '<td style="width:33.3%;background-color:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #1a3644;padding:10px 12px;vertical-align:top;">' +
+                    '<p style="margin:0 0 4px 0;font-size:9.5px;font-weight:bold;text-transform:uppercase;color:#64748b;text-align:left;text-indent:0;">SUBFUNÇÃO / FONTE</p>' +
+                    '<p style="margin:0;font-size:15.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">301 · Federal</p>' +
+                    '<p style="margin:4px 0 0 0;font-size:11px;color:#475569;text-align:left;text-indent:0;">Atenção Básica · Manutenção</p>' +
+                '</td>' +
+                '<td style="width:33.3%;background-color:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #13898c;padding:10px 12px;vertical-align:top;">' +
+                    '<p style="margin:0 0 4px 0;font-size:9.5px;font-weight:bold;text-transform:uppercase;color:#64748b;text-align:left;text-indent:0;">CRÉDITO DISPONÍVEL</p>' +
+                    '<p style="margin:0;font-size:15.5px;font-weight:bold;color:#13898c;text-align:left;text-indent:0;">R$ [000.000,00]</p>' +
+                    '<p style="margin:4px 0 0 0;font-size:11px;color:#475569;text-align:left;text-indent:0;">Dotação autorizada no QDD</p>' +
+                '</td>' +
+                '<td style="width:33.3%;background-color:#ffffff;border:1px solid #cbd5e1;border-top:4px solid #eab338;padding:10px 12px;vertical-align:top;">' +
+                    '<p style="margin:0 0 4px 0;font-size:9.5px;font-weight:bold;text-transform:uppercase;color:#64748b;text-align:left;text-indent:0;">CATEGORIA DESPESA</p>' +
+                    '<p style="margin:0;font-size:15.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">Custeio (3.3.90)</p>' +
+                    '<p style="margin:4px 0 0 0;font-size:11px;color:#475569;text-align:left;text-indent:0;">Elemento de despesa compatível</p>' +
+                '</td>' +
+                '</tr></table>';
+        }
+
+        function buildCardSipsSlide19() {
+            return '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;margin:12px 0;background-color:#f4f8f9;">' +
+                '<div style="background-color:#021D4D;border-bottom:4px solid #13898c;padding:14px 20px;color:#ffffff;">' +
+                    '<p style="margin:0 0 2px 0;font-size:18px;font-weight:bold;color:#ffffff;text-align:left;text-indent:0;">Canais de contato</p>' +
+                    '<p style="margin:0;font-size:11.5px;color:#9ed7d9;text-align:left;text-indent:0;">Sistemas de Informação e Planejamento em Saúde • Secretaria Municipal de Saúde</p>' +
+                '</div>' +
+                '<table style="width:100%;border-collapse:separate;border-spacing:14px;background-color:#f4f8f9;"><tr>' +
+                    '<td style="width:38%;background-color:#ffffff;border:1px solid #cbd5e1;border-radius:12px;padding:16px;text-align:center;vertical-align:middle;">' +
+                        '<div style="margin:0 auto 12px auto;display:inline-block;"><img src="' + LOGOS.sipsWebp.url + '" alt="' + LOGOS.sipsWebp.alt + '" style="width:180px;max-width:100%;height:auto;display:block;border:0;"></div>' +
+                        '<div style="height:3px;background-color:#13898c;width:75%;margin:0 auto 10px auto;"></div>' +
+                        '<p style="margin:0;font-size:12.5px;font-weight:bold;color:#021D4D;text-align:center;text-indent:0;">Planejamento, informação e apoio à gestão do SUS.</p>' +
+                    '</td>' +
+                    '<td style="width:62%;vertical-align:top;padding:2px 4px;">' +
+                        '<div style="margin-bottom:10px;">' +
+                            '<p style="margin:0 0 1px 0;font-size:10px;font-weight:bold;color:#13898c;text-transform:uppercase;text-align:left;text-indent:0;">TELEFONES</p>' +
+                            '<p style="margin:0 0 4px 0;font-size:13px;font-weight:bold;color:#021D4D;text-align:left;text-indent:0;">Benigno, Damares e Márcia • (38) 2211-4371</p>' +
+                            '<p style="margin:0;font-size:13px;font-weight:bold;color:#021D4D;text-align:left;text-indent:0;">Anne • (38) 2211-4934</p>' +
+                        '</div>' +
+                        '<div style="margin-bottom:10px;">' +
+                            '<p style="margin:0 0 1px 0;font-size:10px;font-weight:bold;color:#13898c;text-transform:uppercase;text-align:left;text-indent:0;">E-MAIL</p>' +
+                            '<p style="margin:0;font-size:13px;color:#021D4D;text-align:left;text-indent:0;">smsmocprojetos@montesclaros.mg.gov.br</p>' +
+                        '</div>' +
+                        '<div style="margin-bottom:10px;">' +
+                            '<p style="margin:0 0 1px 0;font-size:10px;font-weight:bold;color:#13898c;text-transform:uppercase;text-align:left;text-indent:0;">SITE</p>' +
+                            '<p style="margin:0;font-size:13px;color:#021D4D;text-align:left;text-indent:0;">saúde.montesclaros.mg.gov.br</p>' +
+                        '</div>' +
+                        '<div style="margin-bottom:12px;">' +
+                            '<p style="margin:0 0 1px 0;font-size:10px;font-weight:bold;color:#13898c;text-transform:uppercase;text-align:left;text-indent:0;">ENDEREÇO</p>' +
+                            '<p style="margin:0;font-size:12.5px;color:#021D4D;text-align:left;text-indent:0;">Av. Governador Magalhães Pinto, 4.000 — Jaraguá – Montes Claros/MG – 39.404-166</p>' +
+                        '</div>' +
+                        '<div style="background-color:#e3f1f3;border:1px solid #4da6a9;border-radius:8px;padding:8px 12px;text-align:center;font-size:13px;font-weight:bold;color:#021D4D;">' +
+                            '1Doc: SS » SS-DAF » SS-DAF-CCROP' +
+                        '</div>' +
+                    '</td>' +
+                '</tr></table>' +
+            '</div>';
+        }
+
+        // ===================================================================
+        // TODOS OS TEMPLATES (4 PRINCIPAIS PRESERVADOS + 5 EXTRAS)
+        // ===================================================================
+        var TEMPLATES = {};
+
+        // 1. Memorando / Transposição e Saldos
+        TEMPLATES.memorando = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            '<div style="height:5px;background-color:#13898c;margin-bottom:14px;"></div>' +
+            '<table style="width:100%;border-collapse:collapse;margin-bottom:14px;"><tr>' +
+                '<td style="vertical-align:middle;padding:0;">' +
+                    '<img src="' + LOGOS.azul.url + '" alt="' + LOGOS.azul.alt + '" style="width:235px;max-width:100%;height:auto;display:block;margin-bottom:6px;">' +
+                    '<p style="margin:0;font-size:15.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">Coordenadoria de Captação de Recursos e Orçamento Público</p>' +
+                '</td>' +
+                '<td style="vertical-align:middle;text-align:right;padding:0;width:225px;">' +
+                    '<span style="display:inline-block;background-color:#e3f1f3;border:1px solid #13898c;color:#1a3644;font-size:11px;font-weight:bold;padding:5px 10px;border-radius:14px;">1Doc: SS » SS-DAF » SS-DAF-CCROP</span>' +
+                '</td>' +
+            '</tr></table>' +
+            '<div style="background-color:#f4f8f9;border:1px solid #cbd5e1;border-left:5px solid #13898c;padding:10px 14px;margin-bottom:16px;">' +
+                '<p style="margin:0 0 4px 0;font-size:13px;color:#1a3644;text-align:left;text-indent:0;"><strong>Assunto:</strong> [Ex.: Transposição / Transferência de Saldos Financeiros — LC nº .../202X]</p>' +
+                '<p style="margin:0;font-size:12.5px;color:#475569;text-align:left;text-indent:0;"><strong>Destinatário / Ciência:</strong> [Ex.: Gabinete SMS (SS) / Diretoria Administrativa e Financeira (SS-DAF)]</p>' +
+            '</div>' +
+            '<p style="margin:0 0 12px 0;text-align:justify;text-indent:1.5cm;">Prezado(a) Senhor(a), encaminhamos a documentação e o demonstrativo consolidado referentes ao processo de [transposição/transferência orçamentária / repasse de recurso], em conformidade com [citar Lei Complementar, Resolução SES/MG ou Portaria MS], para ciência, validação técnica e prosseguimento dos trâmites cabíveis.</p>' +
+            '<table style="width:100%;border-collapse:collapse;margin:14px 0;font-size:12.5px;">' +
+                '<thead><tr style="background-color:#1a3644;color:#ffffff;">' +
+                    '<th style="padding:8px 10px;border:1px solid #1a3644;text-align:left;">Instrumento / Resolução</th>' +
+                    '<th style="padding:8px 10px;border:1px solid #1a3644;text-align:right;width:125px;">Valor (R$)</th>' +
+                    '<th style="padding:8px 10px;border:1px solid #1a3644;text-align:left;">Dotação Origem → Destino</th>' +
+                    '<th style="padding:8px 10px;border:1px solid #1a3644;text-align:left;">Tipo / Objeto</th>' +
+                '</tr></thead>' +
+                '<tbody>' +
+                    '<tr style="background-color:#ffffff;"><td style="padding:7px 10px;border:1px solid #cbd5e1;">[Resolução / Portaria nº ...]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;text-align:right;font-weight:bold;color:#1a3644;">R$ [0,00]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">[02.12.XX...] → [02.12.XX...]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">[Transferência / Material ...]</td></tr>' +
+                    '<tr style="background-color:#f4f8f9;"><td style="padding:7px 10px;border:1px solid #cbd5e1;">[Resolução / Portaria nº ...]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;text-align:right;font-weight:bold;color:#1a3644;">R$ [0,00]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">[02.12.XX...] → [02.12.XX...]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">[Transposição / Equipamento ...]</td></tr>' +
+                    '<tr style="background-color:#e3f1f3;font-weight:bold;color:#1a3644;"><td style="padding:8px 10px;border:1px solid #13898c;">TOTAL CONSOLIDADO</td><td style="padding:8px 10px;border:1px solid #13898c;text-align:right;">R$ [0,00]</td><td colspan="2" style="padding:8px 10px;border:1px solid #13898c;">[Observação ou exercício de referência]</td></tr>' +
+                '</tbody>' +
+            '</table>' +
+            '<div style="background-color:#fef9e7;border:1px solid #f0d78c;border-left:5px solid #eab338;padding:11px 14px;margin:14px 0;">' +
+                '<p style="margin:0 0 6px 0;font-size:13px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">Relação de Anexos Integrantes:</p>' +
+                '<ul style="margin:0;padding-left:18px;font-size:12.5px;color:#1f2937;"><li style="margin-bottom:3px;">[01_Planilha_Saldos_Financeiros.pdf]</li><li style="margin-bottom:3px;">[02_Declaracao_Cumprimento_Objeto.pdf]</li><li style="margin-bottom:0;">[03_Oficio_ou_Justificativa_Tecnica.pdf]</li></ul>' +
+            '</div>' +
+            '<p style="margin:12px 0 0 0;text-align:left;text-indent:0;">Colocamo-nos à disposição para quaisquer esclarecimentos necessários.</p>' +
+            '</div>';
+
+        // 2. Informação Técnica Orçamentária (PLOA 2027)
+        TEMPLATES.orcamento = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            '<div style="height:5px;background-color:#13898c;margin-bottom:14px;"></div>' +
+            '<table style="width:100%;border-collapse:collapse;margin-bottom:12px;"><tr>' +
+                '<td style="vertical-align:middle;padding:0;">' +
+                    '<p style="margin:0 0 2px 0;font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:0.6px;color:#13898c;text-align:left;text-indent:0;">Informação Técnica Orçamentária • SS-DAF-CCROP</p>' +
+                    '<h2 style="margin:0 0 3px 0;font-size:19px;font-weight:bold;color:#1a3644;">[Título: Ex.: Análise de Dotação e Previsão Orçamentária — QDD / PLOA]</h2>' +
+                    '<p style="margin:0;font-size:12px;color:#475569;text-align:left;text-indent:0;">Consolidação orçamentária referente à [Subfunção / Ação / Projeto-Atividade] • Exercício [202X]</p>' +
+                '</td>' +
+                '<td style="vertical-align:top;text-align:right;padding:0 0 0 12px;width:205px;">' +
+                    '<img src="' + LOGOS.azul.url + '" alt="' + LOGOS.azul.alt + '" style="width:195px;max-width:100%;height:auto;display:inline-block;">' +
+                '</td>' +
+            '</tr></table>' +
+            '<table style="width:100%;border-collapse:separate;border-spacing:8px 0;margin:0 -8px 12px -8px;"><tr>' +
+                '<td style="width:56%;background-color:#1a3644;color:#ffffff;padding:18px 20px;border-radius:10px;vertical-align:middle;">' +
+                    '<p style="margin:0 0 6px 0;font-size:11.5px;font-weight:bold;color:#4da6a9;text-transform:uppercase;text-align:left;text-indent:0;">[SUBFUNÇÃO / DOTAÇÃO: Ex.: 301 - Atenção Básica]</p>' +
+                    '<p style="margin:0 0 6px 0;font-size:26px;font-weight:bold;color:#ffffff;text-align:left;text-indent:0;">R$ [0,00]</p>' +
+                    '<p style="margin:0;font-size:12px;color:#b6dce0;text-align:left;text-indent:0;">[Programa / Projeto-Atividade / Ficha QDD nº ...]</p>' +
+                '</td>' +
+                '<td style="width:44%;padding:0;vertical-align:top;">' +
+                    '<table style="width:100%;border-collapse:separate;border-spacing:0 8px;margin:-8px 0;">' +
+                        '<tr><td style="background-color:#e3f1f3;border:1px solid #9ec2c7;padding:11px 14px;border-radius:8px;"><p style="margin:0 0 2px 0;font-size:11.5px;color:#475569;font-weight:bold;text-align:left;text-indent:0;">Custeio (Despesa Corrente)</p><p style="margin:0;font-size:17px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">R$ [0,00]</p></td></tr>' +
+                        '<tr><td style="background-color:#ffffff;border:1px solid #cbd5e1;padding:11px 14px;border-radius:8px;"><p style="margin:0 0 2px 0;font-size:11.5px;color:#475569;font-weight:bold;text-align:left;text-indent:0;">Capital (Investimento)</p><p style="margin:0;font-size:17px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">R$ [0,00]</p></td></tr>' +
+                    '</table>' +
+                '</td>' +
+            '</tr></table>' +
+            '<div style="background-color:#fef9e7;border:1px solid #f0d78c;border-radius:10px;padding:10px;margin-bottom:14px;">' +
+                '<table style="width:100%;border-collapse:separate;border-spacing:8px 0;"><tr>' +
+                    '<td style="width:33.3%;background-color:#ffffff;border:1px solid #e7cf85;border-radius:8px;padding:10px;text-align:center;"><p style="margin:0 0 4px 0;font-size:11.5px;font-weight:bold;color:#13898c;text-align:center;text-indent:0;">Recursos Municipais</p><p style="margin:0;font-size:14px;font-weight:bold;color:#1a3644;text-align:center;text-indent:0;">R$ [0,00]</p></td>' +
+                    '<td style="width:33.3%;background-color:#ffffff;border:1px solid #e7cf85;border-radius:8px;padding:10px;text-align:center;"><p style="margin:0 0 4px 0;font-size:11.5px;font-weight:bold;color:#b45309;text-align:center;text-indent:0;">Recursos Estaduais</p><p style="margin:0;font-size:14px;font-weight:bold;color:#1a3644;text-align:center;text-indent:0;">R$ [0,00]</p></td>' +
+                    '<td style="width:33.3%;background-color:#ffffff;border:1px solid #e7cf85;border-radius:8px;padding:10px;text-align:center;"><p style="margin:0 0 4px 0;font-size:11.5px;font-weight:bold;color:#003366;text-align:center;text-indent:0;">Recursos Federais</p><p style="margin:0;font-size:14px;font-weight:bold;color:#1a3644;text-align:center;text-indent:0;">R$ [0,00]</p></td>' +
+                '</tr></table>' +
+            '</div>' +
+            '<div style="background-color:#f4f8f9;border:1px solid #cbd5e1;border-left:5px solid #13898c;padding:12px 14px;margin-bottom:12px;">' +
+                '<p style="margin:0 0 6px 0;font-size:13.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">Análise Técnica e Disponibilidade</p>' +
+                '<p style="margin:0;font-size:13.5px;text-align:justify;text-indent:0;">[Informar se há saldo orçamentário suficiente na dotação indicada, necessidade de abertura de crédito adicional/suplementação ou vinculação com fonte financeira efetivamente ingressada no Fundo Municipal de Saúde.]</p>' +
+            '</div>' +
+            '<div style="background-color:#e3f1f3;border:1px solid #4da6a9;padding:10px 14px;border-radius:6px;text-align:center;font-size:12.5px;font-weight:bold;color:#1a3644;">Nota Orçamentária: Crédito autorizado na LOA/QDD ≠ disponibilidade financeira imediata em conta.</div>' +
+            '</div>';
+
+        // 3. Ofício / Ciência ao CMS ou Órgãos Externos
+        TEMPLATES.oficio = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            '<div style="height:5px;background-color:#13898c;margin-bottom:14px;"></div>' +
+            '<table style="width:100%;border-collapse:collapse;border-bottom:1px solid #cbd5e1;margin-bottom:14px;"><tr>' +
+                '<td style="width:84px;padding:0 12px 10px 0;vertical-align:middle;"><img src="' + LOGOS.vertical.url + '" alt="' + LOGOS.vertical.alt + '" style="width:74px;max-width:100%;height:auto;display:block;"></td>' +
+                '<td style="padding:0 0 10px 0;vertical-align:middle;">' +
+                    '<p style="margin:0 0 2px 0;font-size:11.5px;font-weight:bold;color:#13898c;text-transform:uppercase;text-align:left;text-indent:0;">Prefeitura Municipal de Montes Claros • Secretaria Municipal de Saúde</p>' +
+                    '<p style="margin:0 0 2px 0;font-size:15.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">Diretoria Administrativa e Financeira • SS-DAF-CCROP</p>' +
+                    '<p style="margin:0;font-size:11.5px;color:#475569;text-align:left;text-indent:0;">Coordenadoria de Captação de Recursos e Orçamento Público • Tels.: (38) 2211-4371 / 2211-4934</p>' +
+                '</td>' +
+            '</tr></table>' +
+            '<p style="margin:0 0 14px 0;font-size:13px;color:#475569;text-align:right;text-indent:0;">Montes Claros/MG, [dia] de [mês] de [202X].</p>' +
+            '<div style="margin-bottom:16px;font-size:13.5px;"><p style="margin:0 0 2px 0;text-align:left;text-indent:0;">Ao(À) Senhor(a)</p><p style="margin:0 0 2px 0;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">[NOME DO DESTINATÁRIO]</p><p style="margin:0;color:#475569;text-align:left;text-indent:0;">[Cargo / Presidente do Conselho Municipal de Saúde de Montes Claros]</p></div>' +
+            '<div style="background-color:#e3f1f3;border-left:5px solid #13898c;padding:10px 14px;margin-bottom:16px;"><p style="margin:0;font-size:13.5px;color:#1a3644;text-align:left;text-indent:0;"><strong>Assunto:</strong> [Ciência / Encaminhamento referente a repasses, saldos ou peça orçamentária]</p></div>' +
+            '<p style="margin:0 0 12px 0;text-align:justify;text-indent:2cm;">Senhor(a) [Presidente / Diretor(a)],</p>' +
+            '<p style="margin:0 0 12px 0;text-align:justify;text-indent:2cm;">Cumprimentando-o(a) cordialmente, e considerando o disposto na [Lei Complementar nº 141/2012 / LC Estadual nº 171/2023 alterada pela LC nº 186/2025 / legislação pertinente], vimos dar ciência e encaminhar a Vossa Senhoria os elementos relativos a [descrever objeto, valores e instrumento].</p>' +
+            '<p style="margin:0 0 14px 0;text-align:justify;text-indent:2cm;">A medida visa otimizar a execução orçamentária e assegurar a efetiva aplicação dos recursos públicos vinculados às ações e serviços de saúde do Município de Montes Claros, observando a regularidade contábil e a transparência junto ao controle social.</p>' +
+            '<div style="background-color:#fef9e7;border-left:5px solid #eab338;padding:10px 14px;margin-bottom:16px;font-size:13px;"><strong style="color:#1a3644;">Providência / Prazo:</strong> [Solicita-se pauta na próxima reunião plenária / ciência formal até DD/MM/202X].</div>' +
+            '<p style="margin:0 0 6px 0;text-align:justify;text-indent:2cm;">Atenciosamente,</p>' +
+            '</div>';
+
+        // 4. Comunicado / Fluxo em Etapas (SMS Branca + SIPS SVG Claro)
+        TEMPLATES.comunicado = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#1f2937;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">' +
+            '<div style="background-color:#1a3644;border-bottom:5px solid #13898c;padding:18px 22px;color:#ffffff;">' +
+                '<table style="width:100%;border-collapse:collapse;margin-bottom:10px;"><tr>' +
+                    '<td style="padding:0;vertical-align:middle;"><img src="' + LOGOS.branca.url + '" alt="' + LOGOS.branca.alt + '" style="width:215px;max-width:100%;height:auto;display:block;"></td>' +
+                    '<td style="padding:0;text-align:right;vertical-align:middle;"><img src="' + LOGOS.sipsWebpClara.url + '" alt="' + LOGOS.sipsWebpClara.alt + '" style="width:128px;max-width:100%;height:auto;display:inline-block;border:0;"></td>' +
+                '</tr></table>' +
+                '<p style="margin:0 0 4px 0;font-size:11px;font-weight:bold;letter-spacing:0.8px;color:#eab338;text-transform:uppercase;text-align:left;text-indent:0;">Comunicado Técnico • SS-DAF-CCROP</p>' +
+                '<h2 style="margin:0 0 4px 0;font-size:20px;font-weight:bold;color:#ffffff;">[Título do Comunicado: Ex.: Fluxo de Execução / Emendas / Prazos Orçamentários]</h2>' +
+                '<p style="margin:0;font-size:12.5px;color:#b6dce0;text-align:left;text-indent:0;">Orientações objetivas para alinhamento entre setores da Secretaria Municipal de Saúde.</p>' +
+            '</div>' +
+            '<div style="padding:18px 20px;background-color:#f4f8f9;">' +
+                '<div style="background-color:#ffffff;border:1px solid #cbd5e1;border-left:5px solid #13898c;border-radius:6px;padding:11px 14px;margin-bottom:10px;"><p style="margin:0 0 4px 0;font-size:13.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">1. Enquadramento e Origem do Recurso</p><p style="margin:0;font-size:13px;color:#1f2937;text-align:left;text-indent:0;">[Detalhar portaria, resolução, emenda parlamentar ou fonte vinculada e a respectiva dotação no QDD.]</p></div>' +
+                '<div style="background-color:#ffffff;border:1px solid #cbd5e1;border-left:5px solid #eab338;border-radius:6px;padding:11px 14px;margin-bottom:10px;"><p style="margin:0 0 4px 0;font-size:13.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">2. Providência do Setor Solicitante / Diretoria</p><p style="margin:0;font-size:13px;color:#1f2937;text-align:left;text-indent:0;">[Descrever documentos, justificativas ou aprovações no CMS necessárias para viabilizar o empenho/alteração.]</p></div>' +
+                '<div style="background-color:#ffffff;border:1px solid #cbd5e1;border-left:5px solid #13898c;border-radius:6px;padding:11px 14px;margin-bottom:14px;"><p style="margin:0 0 4px 0;font-size:13.5px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">3. Liberação e Acompanhamento Orçamentário</p><p style="margin:0;font-size:13px;color:#1f2937;text-align:left;text-indent:0;">[Informar retorno à SS-DAF-CCROP para liberação do crédito e registro no acompanhamento financeiro.]</p></div>' +
+                '<div style="background-color:#e3f1f3;border:1px solid #4da6a9;border-radius:6px;padding:10px 14px;text-align:center;font-size:13px;font-weight:bold;color:#1a3644;">PRAZO / REFERÊNCIA: [Informar data limite ou exercício vigente]</div>' +
+            '</div>' +
+            '<div style="background-color:#021D4D;padding:11px 20px;color:#ffffff;font-size:11.5px;"><strong>Canais SS-DAF-CCROP:</strong> (38) 2211-4371 (Damares, Benigno, Márcia) • (38) 2211-4934 (Anne) • smsmocprojetos@montesclaros.mg.gov.br</div>' +
+            '</div>';
+
+        // 5. EXTRA: Despacho Orçamentário Completo (do modelo (3))
+        TEMPLATES.despacho = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            buildCabecalhoTricolor('Informação Orçamentária · SS-DAF-CCROP', 'DECLARAÇÃO DE DISPONIBILIDADE E DOTAÇÃO ORÇAMENTÁRIA', 'Coordenadoria de Captação de Recursos e Orçamento Público · Secretaria Municipal de Saúde') +
+            buildFichaMetadados() +
+            buildCardsKPI3() +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Prezado(a) Senhor(a),</p>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Em atendimento à solicitação contida nos autos, esta <strong>Coordenadoria de Captação de Recursos e Orçamento Público (SS-DAF-CCROP)</strong> informa a classificação funcional-programática e a disponibilidade orçamentária para o custeio da despesa pretendida, conforme detalhado no quadro abaixo:</p>' +
+            '<table style="width:100%;border-collapse:collapse;border:1px solid #cbd5e1;margin:0 0 14px 0;font-size:12.5px;"><thead><tr><th style="background-color:#1a3644;color:#ffffff;padding:8px 10px;border:1px solid #1a3644;text-align:left;">Subfunção / Programa</th><th style="background-color:#1a3644;color:#ffffff;padding:8px 10px;border:1px solid #1a3644;text-align:left;">Fonte de Recurso</th><th style="background-color:#1a3644;color:#ffffff;padding:8px 10px;border:1px solid #1a3644;text-align:left;">Natureza / Ficha</th><th style="background-color:#1a3644;color:#ffffff;padding:8px 10px;border:1px solid #1a3644;text-align:right;">Valor (R$)</th></tr></thead><tbody><tr><td style="padding:7px 10px;border:1px solid #cbd5e1;"><strong>301</strong> - Atenção Básica</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">1.600.000 (Federal)</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">Custeio · Ficha [000]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;text-align:right;font-weight:bold;color:#1a3644;">R$ [0,00]</td></tr><tr><td style="padding:7px 10px;border:1px solid #cbd5e1;background-color:#f4f8f9;"><strong>302</strong> - Assist. Hospitalar e Amb.</td><td style="padding:7px 10px;border:1px solid #cbd5e1;background-color:#f4f8f9;">1.500.000 (Municipal)</td><td style="padding:7px 10px;border:1px solid #cbd5e1;background-color:#f4f8f9;">Capital · Ficha [000]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;background-color:#f4f8f9;text-align:right;font-weight:bold;color:#1a3644;">R$ [0,00]</td></tr></tbody></table>' +
+            '<div style="background-color:#f0fdf4;border:1px solid #bbf7d0;border-left:4px solid #13898c;padding:12px 16px;margin:14px 0;font-size:13px;color:#14532d;"><p style="margin:0;text-align:left;text-indent:0;"><strong>Parecer Favorável de Disponibilidade:</strong> Certifica-se que há saldo orçamentário suficiente na dotação indicada acima para acobertar a despesa pretendida no exercício vigente.</p></div>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Encaminhamos os autos para prosseguimento dos trâmites administrativos e financeiros cabíveis, permanecendo à disposição pelos ramais (38) 2211-4371 / 2211-4934.</p>' +
+            '<p style="text-align:left;text-indent:0;margin:0;">Atenciosamente,</p></div>';
+
+        // 6. EXTRA: Nota Técnica / Parecer (do modelo (3))
+        TEMPLATES.nota = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            buildCabecalhoTricolor('Nota Técnica · Planejamento e Orçamento SUS', 'ANÁLISE DE VIABILIDADE ORÇAMENTÁRIA E CAPTAÇÃO DE RECURSOS', 'Subsídio técnico-administrativo · Secretaria Municipal de Saúde de Montes Claros') +
+            buildFichaMetadados() +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Ao Setor Solicitante / Diretoria,</p>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 14px 0;">Trata-se de análise técnica acerca da viabilidade orçamentária e financeira para execução de [descrever o objeto/projeto], considerando as diretrizes do Quadro de Detalhamento da Despesa (QDD) vigente e as normas de execução dos recursos vinculados ao Sistema Único de Saúde (SUS).</p>' +
+            '<h3 style="font-size:15px;font-weight:bold;color:#1a3644;border-bottom:2px solid #13898c;padding-bottom:4px;margin:18px 0 10px 0;">1. Enquadramento Orçamentário e Fonte de Recursos</h3>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 14px 0;">[Detalhar se o recurso é municipal, estadual ou federal, se decorre de emenda parlamentar ou portaria específica do Ministério da Saúde / SES-MG.]</p>' +
+            '<div style="background-color:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #003366;padding:12px 16px;margin:14px 0;font-size:13px;color:#003366;"><p style="margin:0;text-align:left;text-indent:0;"><strong>Observação Técnica (QDD / Execução):</strong> [Insira aqui o detalhamento sobre a vinculação da fonte, emenda parlamentar ou regra de execução orçamentária.]</p></div>' +
+            '<h3 style="font-size:15px;font-weight:bold;color:#1a3644;border-bottom:2px solid #13898c;padding-bottom:4px;margin:18px 0 10px 0;">2. Encaminhamento Sugerido</h3>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Diante do exposto, sugerimos [indicar a providência: abertura de crédito adicional, emissão de pré-empenho ou adequação do termo de referência].</p>' +
+            '<p style="text-align:left;text-indent:0;margin:0;">Atenciosamente,</p></div>';
+
+        // 7. EXTRA: Memorando Simples (CI) (do modelo (3))
+        TEMPLATES.ci = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            '<div style="margin-bottom:14px;"><img src="' + LOGOS.azul.url + '" alt="' + LOGOS.azul.alt + '" style="height:40px;border:0;display:block;"></div>' +
+            '<div style="margin-bottom:14px;font-size:14px;line-height:1.5;color:#1a3644;"><strong>Ao Setor / Coordenação:</strong> [Nome do Setor Destinatário]<br>Secretaria Municipal de Saúde de Montes Claros</div>' +
+            '<div style="background-color:#f4f8f9;border-left:4px solid #13898c;padding:8px 12px;margin-bottom:16px;font-size:14px;font-weight:bold;color:#1a3644;">Assunto: [Inserir o assunto da Comunicação Interna]</div>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Prezados(as),</p>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Cumprimentando-os cordialmente, a <strong>Coordenadoria de Captação de Recursos e Orçamento Público (SS-DAF-CCROP)</strong> vem, por meio deste, solicitar/encaminhar [descrever o conteúdo da comunicação].</p>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 14px 0;">Colocamo-nos à disposição para eventuais esclarecimentos pelos telefones (38) 2211-4371 / 2211-4934.</p>' +
+            '<p style="text-align:left;text-indent:0;margin:0;">Atenciosamente,</p></div>';
+
+        // 8. EXTRA: Encaminhamento c/ Citação (do modelo (3))
+        TEMPLATES.encaminhamento = '<div data-ploa-wrap="1" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;">' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 12px 0;">Prezados(as),</p>' +
+            '<p style="text-align:justify;text-indent:2cm;margin:0 0 14px 0;">Encaminhamos, para conhecimento e providências pertinentes, o expediente abaixo transcrito na íntegra:</p>' +
+            '<div style="border-left:4px solid #13898c;padding:16px 20px;margin:14px 0 18px 0;background-color:#f4f8f9;">' +
+                '<div style="margin-bottom:12px;"><img src="' + LOGOS.vertical.url + '" alt="' + LOGOS.vertical.alt + '" style="height:44px;width:auto;display:block;border:0;"></div>' +
+                '<p style="margin:0 0 10px 0;font-size:13px;font-weight:bold;color:#1a3644;text-transform:uppercase;letter-spacing:0.5px;text-align:left;text-indent:0;">Documento Encaminhado na Íntegra</p>' +
+                '<p style="text-align:justify;text-indent:2cm;margin:0;color:#1f2937;">[Cole aqui o texto integral do ofício, despacho ou solicitação que deseja repassar dentro deste quadro destacado...]</p>' +
+            '</div>' +
+            '<p style="text-align:left;text-indent:0;margin:0;">Atenciosamente,</p></div>';
+
+        // 9. EXTRA: Canais de Contato SIPS (Slide 19 com SVG Vetorial)
+        TEMPLATES.sips = buildCardSipsSlide19();
+
+        // ===================================================================
+        // BLOQUINHOS MODULARES SIMPLES & EXECUTIVOS
+        // ===================================================================
+        var SNIPPETS = {
+            despacho: '<div style="background-color:#f4f8f9;border:1px solid #cbd5e1;border-left:5px solid #13898c;padding:11px 14px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:13.5px;line-height:1.5;color:#1f2937;"><p style="margin:0 0 4px 0;font-size:12px;font-weight:bold;color:#13898c;text-transform:uppercase;text-align:left;text-indent:0;">Despacho Técnico • SS-DAF-CCROP</p><p style="margin:0;text-align:justify;text-indent:0;">Conforme análise desta Coordenadoria, informamos que [descrever encaminhamento, ciência ou providência orçamentária].</p></div><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            ficha: '<table style="width:100%;border-collapse:collapse;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:12.5px;border:1px solid #cbd5e1;"><thead><tr style="background-color:#1a3644;color:#ffffff;"><th colspan="2" style="padding:7px 10px;text-align:left;">Ficha Orçamentária / Dotação</th></tr></thead><tbody><tr><td style="padding:6px 10px;border:1px solid #cbd5e1;background-color:#e3f1f3;font-weight:bold;width:180px;color:#1a3644;">Programa / Ação:</td><td style="padding:6px 10px;border:1px solid #cbd5e1;">[Ex.: Subfunção 301 • Manutenção ...]</td></tr><tr><td style="padding:6px 10px;border:1px solid #cbd5e1;background-color:#e3f1f3;font-weight:bold;color:#1a3644;">Dotação / Elemento:</td><td style="padding:6px 10px;border:1px solid #cbd5e1;">[02.12.XX.XX.XXX.XXXX.XXXX - X.X.XX.XX]</td></tr><tr><td style="padding:6px 10px;border:1px solid #cbd5e1;background-color:#e3f1f3;font-weight:bold;color:#1a3644;">Fonte de Recurso:</td><td style="padding:6px 10px;border:1px solid #cbd5e1;">[Ex.: 1500 / 1600 Federal / 1621 Estadual]</td></tr><tr><td style="padding:6px 10px;border:1px solid #cbd5e1;background-color:#e3f1f3;font-weight:bold;color:#1a3644;">Valor / Saldo:</td><td style="padding:6px 10px;border:1px solid #cbd5e1;font-weight:bold;color:#1a3644;">R$ [0,00]</td></tr></tbody></table><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            custeioCapital: '<table style="width:100%;border-collapse:separate;border-spacing:8px 0;margin:10px -8px;font-family:Arial,Helvetica,sans-serif;"><tr><td style="width:50%;background-color:#e3f1f3;border:1px solid #9ec2c7;border-left:5px solid #13898c;border-radius:8px;padding:11px 14px;"><p style="margin:0 0 2px 0;font-size:11.5px;font-weight:bold;color:#475569;text-align:left;text-indent:0;">CUSTEIO (DESPESA CORRENTE)</p><p style="margin:0;font-size:18px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">R$ [0,00]</p></td><td style="width:50%;background-color:#ffffff;border:1px solid #cbd5e1;border-left:5px solid #eab338;border-radius:8px;padding:11px 14px;"><p style="margin:0 0 2px 0;font-size:11.5px;font-weight:bold;color:#475569;text-align:left;text-indent:0;">CAPITAL (INVESTIMENTO)</p><p style="margin:0;font-size:18px;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">R$ [0,00]</p></td></tr></table><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            cartaoValor: '<div style="background-color:#1a3644;color:#ffffff;border-radius:10px;padding:14px 18px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;"><p style="margin:0 0 4px 0;font-size:11px;font-weight:bold;color:#4da6a9;text-transform:uppercase;letter-spacing:0.6px;text-align:left;text-indent:0;">[RÓTULO: EX.: VALOR TOTAL DO REPASSE / SALDO]</p><p style="margin:0 0 3px 0;font-size:22px;font-weight:bold;color:#ffffff;text-align:left;text-indent:0;">R$ [0,00]</p><p style="margin:0;font-size:12px;color:#b6dce0;text-align:left;text-indent:0;">[Instrumento, Resolução SES/MG, Portaria MS ou Ficha]</p></div><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            callout: '<div style="background-color:#e3f1f3;border-left:4px solid #13898c;padding:10px 14px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#1a3644;"><strong>[Destaque]:</strong> [Inserir observação orçamentária ou financeira aqui.]</div><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            alerta: '<div style="background-color:#fef9e7;border:1px solid #f0d78c;border-left:5px solid #eab338;padding:10px 14px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#4a370d;"><strong>Prazo / Pendência:</strong> [Informar data limite ou documento pendente para liberação do crédito.]</div><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            anexos: '<div style="background-color:#fef9e7;border:1px solid #f0d78c;border-left:5px solid #eab338;padding:10px 14px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:12.5px;color:#1f2937;"><p style="margin:0 0 5px 0;font-weight:bold;color:#1a3644;text-align:left;text-indent:0;">Relação de Anexos:</p><ul style="margin:0;padding-left:18px;"><li>[01_Documento_Anexo.pdf]</li><li>[02_Planilha_Consolidada.pdf]</li></ul></div><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            tabela: '<table style="width:100%;border-collapse:collapse;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:12.5px;"><thead><tr style="background-color:#1a3644;color:#ffffff;"><th style="padding:7px 10px;border:1px solid #1a3644;text-align:left;">Item / Descrição</th><th style="padding:7px 10px;border:1px solid #1a3644;text-align:left;">Dotação / Fonte</th><th style="padding:7px 10px;border:1px solid #1a3644;text-align:right;">Valor (R$)</th></tr></thead><tbody><tr><td style="padding:7px 10px;border:1px solid #cbd5e1;">[Descrição]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;">[Fonte / Ficha]</td><td style="padding:7px 10px;border:1px solid #cbd5e1;text-align:right;font-weight:bold;">R$ [0,00]</td></tr></tbody></table><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            linha: '<hr style="border:0;border-top:2px solid #cbd5e1;margin:14px 0;" />',
+            cabTricolor: buildCabecalhoTricolor('SS-DAF-CCROP · Secretaria Municipal de Saúde', '[TÍTULO DO DOCUMENTO]', '[Subtítulo ou referência técnica]'),
+            kpis3: buildCardsKPI3(),
+            cardSips: buildCardSipsSlide19(),
+            calloutOk: '<div style="background-color:#f0fdf4;border:1px solid #bbf7d0;border-left:4px solid #13898c;padding:12px 16px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#14532d;"><strong>Parecer Favorável de Disponibilidade:</strong> Certifica-se que há saldo orçamentário suficiente na dotação indicada para acobertar a despesa pretendida.</div><p style="margin:0 0 10px 0;">&nbsp;</p>',
+            calloutInfo: '<div style="background-color:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #003366;padding:12px 16px;margin:12px 0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#003366;"><strong>Observação Técnica (QDD / Execução):</strong> [Detalhamento sobre vinculação da fonte, emenda parlamentar ou regra de execução.]</div><p style="margin:0 0 10px 0;">&nbsp;</p>'
+        };
+
+        // ===================================================================
+        // SELEÇÃO, CORES E FORMATAÇÃO
+        // ===================================================================
+        var savedRange = null;
+        var isDirty = false;
+
+        function saveSelection() {
+            var sel = window.getSelection();
+            if (sel && sel.rangeCount > 0) {
+                var r = sel.getRangeAt(0);
+                if (editorVisual.contains(r.commonAncestorContainer)) {
+                    savedRange = r.cloneRange();
+                }
+            }
+        }
+
+        function restoreSelection() {
+            editorVisual.focus({ preventScroll: true });
+            if (savedRange && editorVisual.contains(savedRange.commonAncestorContainer)) {
+                var sel = window.getSelection();
+                sel.removeAllRanges();
+                sel.addRange(savedRange);
+                return sel;
+            }
+            return window.getSelection();
+        }
+
+        document.querySelectorAll('#toolbar button, .snippets-bar button, .templates-bar button').forEach(function(btn) {
+            btn.addEventListener('mousedown', function(e) {
+                e.preventDefault();
+                saveSelection();
+            });
+        });
+
+        function format(command, value) {
+            restoreSelection();
+            try { document.execCommand('styleWithCSS', false, true); } catch (e) {}
+            document.execCommand(command, false, value || null);
+            saveSelection();
+            isDirty = true;
+            updateToolbarState();
+        }
+
+        function applyFontSize(size) {
+            if (!size) return;
+            var sel = restoreSelection();
+            if (!sel || sel.isCollapsed) {
+                mostrarToast('Selecione primeiro o trecho de texto para mudar o tamanho!', true);
+                document.getElementById('fontSizeSelect').value = '';
+                return;
+            }
+            document.execCommand('fontSize', false, size);
+            saveSelection();
+            isDirty = true;
+            document.getElementById('fontSizeSelect').value = '';
+        }
+
+        function hasSelectedText(sel) {
+            return sel && sel.rangeCount > 0 && !sel.isCollapsed && sel.toString().length > 0;
+        }
+
+        function applyColor(hex) {
+            var sel = restoreSelection();
+            if (!hasSelectedText(sel)) {
+                mostrarToast('Selecione primeiro a palavra ou frase para mudar a cor!', true);
+                return;
+            }
+            try { document.execCommand('styleWithCSS', false, true); } catch (e) {}
+            document.execCommand('foreColor', false, hex);
+            document.getElementById('foreColorPicker').value = hex;
+            saveSelection();
+            isDirty = true;
+        }
+
+        function applyHilite(hex) {
+            var sel = restoreSelection();
+            if (!hasSelectedText(sel)) {
+                mostrarToast('Selecione primeiro o texto para aplicar ou limpar marca-texto!', true);
+                return;
+            }
+            try { document.execCommand('styleWithCSS', false, true); } catch (e) {}
+            var ok = document.execCommand('hiliteColor', false, hex);
+            if (!ok) document.execCommand('backColor', false, hex);
+            if (hex !== 'transparent') document.getElementById('hiliteColorPicker').value = hex;
+            saveSelection();
+            isDirty = true;
+        }
+
+        document.getElementById('foreColorPicker').addEventListener('mousedown', saveSelection);
+        document.getElementById('hiliteColorPicker').addEventListener('mousedown', saveSelection);
+        document.getElementById('foreColorPicker').addEventListener('input', function() { applyColor(this.value); });
+        document.getElementById('foreColorPicker').addEventListener('change', function() { applyColor(this.value); });
+        document.getElementById('hiliteColorPicker').addEventListener('input', function() { applyHilite(this.value); });
+        document.getElementById('hiliteColorPicker').addEventListener('change', function() { applyHilite(this.value); });
+
+        // ===================================================================
+        // CONTROLE DE DROPDOWNS, TEMPLATES, BLOQUINHOS E LOGOS
+        // ===================================================================
+        function closeAllMenus() {
+            ['extras-menu', 'exec-menu', 'logo-menu'].forEach(function(id) {
+                var el = document.getElementById(id);
+                if (el) el.classList.add('hidden');
+            });
+        }
+
+        function toggleMenu(id, e) {
+            if (e) e.stopPropagation();
+            var target = document.getElementById(id);
+            var wasHidden = target.classList.contains('hidden');
+            closeAllMenus();
+            if (wasHidden) target.classList.remove('hidden');
+        }
+
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.extras-drop') && !e.target.closest('.exec-drop') && !e.target.closest('.logo-drop')) {
+                closeAllMenus();
+            }
+        });
+
+        function insertTemplate(type) {
+            if (!TEMPLATES[type]) return;
+            closeAllMenus();
+            editorVisual.innerHTML = TEMPLATES[type];
+            savedRange = null;
+
+            document.querySelectorAll('.tpl-btn, .extras-menu .menu-opt').forEach(function(b) {
+                b.classList.remove('active-tpl', 'active-opt');
+            });
+            var mainIds = { memorando: 1, orcamento: 1, oficio: 1, comunicado: 1 };
+            var activeBtn = document.getElementById('tpl-' + type);
+            if (activeBtn) {
+                if (mainIds[type]) activeBtn.classList.add('active-tpl');
+                else {
+                    activeBtn.classList.add('active-opt');
+                    document.getElementById('btn-extras-menu').classList.add('active-tpl');
+                }
+            }
+
+            if (!editorHtml.classList.contains('hidden')) switchTab('visual');
+            converterPara1Doc(true);
+        }
+
+        function insertBlockHtml(html, toastMsg) {
+            closeAllMenus();
+            if (!editorHtml.classList.contains('hidden')) switchTab('visual');
+
+            var wrap = editorVisual.querySelector('[data-ploa-wrap="1"]') || editorVisual;
+            if (wrap === editorVisual && wrap.children.length === 1 && wrap.textContent.indexOf('[Comece a digitar seu texto aqui') !== -1) {
+                wrap.innerHTML = '';
+                savedRange = null;
+            }
+
+            var refBlock = null;
+            if (savedRange && wrap.contains(savedRange.commonAncestorContainer)) {
+                var node = savedRange.commonAncestorContainer;
+                if (node.nodeType === 3) node = node.parentNode;
+                while (node && node.parentNode !== wrap) {
+                    node = node.parentNode;
+                }
+                if (node && node.parentNode === wrap) refBlock = node;
+            }
+
+            if (refBlock) {
+                refBlock.insertAdjacentHTML('afterend', html);
+                if (refBlock.nextElementSibling) refBlock.nextElementSibling.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+                wrap.insertAdjacentHTML('beforeend', html);
+                if (wrap.lastElementChild) wrap.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+            savedRange = null;
+            isDirty = true;
+            converterPara1Doc(true);
+            mostrarToast(toastMsg);
+        }
+
+        function insertSnippet(type) {
+            if (!SNIPPETS[type]) return;
+            insertBlockHtml(SNIPPETS[type], 'Bloquinho inserido no documento!');
+        }
+
+        function insertLogo(key) {
+            var html = '';
+            if (key === 'sipsSvg') {
+                html = '<div style="margin:0 0 12px 0;">' + buildSipsSvg('color', 190) + '</div>';
+            } else if (key === 'sipsDataUri') {
+                html = '<div style="margin:0 0 12px 0;">' + buildSipsDataUriImg('color', 190) + '</div>';
+            } else if (key === 'sipsLight') {
+                html = '<div style="margin:0 0 12px 0;background-color:#1a3644;padding:12px 16px;border-radius:8px;display:inline-block;">' + buildSipsSvg('light', 190) + '</div>';
+            } else if (LOGOS[key]) {
+                var item = LOGOS[key];
+                var isDark = key === 'branca' || key === 'sipsWebpClara';
+                var bgStyle = isDark ? 'background-color:#1a3644;padding:10px 14px;border-radius:8px;display:inline-block;' : '';
+                html = '<div style="margin:0 0 12px 0;' + bgStyle + '"><img src="' + item.url + '" alt="' + item.alt + '" style="width:' + item.width + 'px;max-width:100%;height:auto;display:block;border:0;"></div>';
+            }
+            if (html) insertBlockHtml(html, 'Logotipo inserido no documento!');
+        }
+
+        function limparEditor() {
+            closeAllMenus();
+            editorVisual.innerHTML = '<p style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#1f2937;margin:0 0 12px 0;">[Comece a digitar seu texto aqui ou escolha um Template / Bloquinho acima...]</p>';
+            editorHtml.value = editorVisual.innerHTML;
+            outputCode.value = '';
+            savedRange = null;
+            isDirty = false;
+            document.querySelectorAll('.tpl-btn, .extras-menu .menu-opt').forEach(function(b) {
+                b.classList.remove('active-tpl', 'active-opt');
+            });
+            validationBadge.textContent = 'Editor limpo · aguardando geração 1DOC';
+            editorVisual.focus();
+            mostrarToast('Editor limpo!');
+        }
+
+        // ===================================================================
+        // ABAS & CONVERSOR 1DOC (COM PROTEÇÃO DE SVG + VALIDADOR AO VIVO)
+        // ===================================================================
+        function switchTab(tab) {
+            var btnVisual = document.getElementById('tab-visual');
+            var btnHtml = document.getElementById('tab-html');
+            if (tab === 'visual') {
+                editorVisual.innerHTML = editorHtml.value;
+                editorVisual.classList.remove('hidden');
+                editorHtml.classList.add('hidden');
+                toolbar.classList.remove('hidden');
+                btnVisual.classList.add('active');
+                btnHtml.classList.remove('active');
+            } else {
+                editorHtml.value = formatHtml(editorVisual.innerHTML);
+                editorVisual.classList.add('hidden');
+                editorHtml.classList.remove('hidden');
+                toolbar.classList.add('hidden');
+                btnHtml.classList.add('active');
+                btnVisual.classList.remove('active');
+            }
+        }
+
+        var FONT_SIZE_MAP = { '1': '10px', '2': '11px', '3': '13px', '4': '14px', '5': '18px', '6': '24px', '7': '30px' };
+
+        function converterPara1Doc(silencioso) {
+            var conteudoHTML = !editorVisual.classList.contains('hidden')
+                ? editorVisual.innerHTML
+                : editorHtml.value;
+
+            var parser = new DOMParser();
+            var doc = parser.parseFromString(conteudoHTML, 'text/html');
+
+            // Normaliza <font> legado para <span style="...">
+            doc.querySelectorAll('font').forEach(function(f) {
+                var span = doc.createElement('span');
+                if (f.getAttribute('color')) span.style.color = f.getAttribute('color');
+                if (f.getAttribute('size') && FONT_SIZE_MAP[f.getAttribute('size')]) {
+                    span.style.fontSize = FONT_SIZE_MAP[f.getAttribute('size')];
+                }
+                if (f.getAttribute('face')) span.style.fontFamily = f.getAttribute('face');
+                while (f.firstChild) span.appendChild(f.firstChild);
+                f.parentNode.replaceChild(span, f);
+            });
+
+            // Aplica fallback tipográfico apenas a parágrafos soltos
+            doc.querySelectorAll('p').forEach(function(p) {
+                if (p.innerHTML === '&nbsp;' || !p.textContent.trim()) return;
+                var insideStructured = Boolean(p.closest('table') || p.closest('[data-ploa-wrap="1"]'));
+
+                if (!p.style.fontFamily) p.style.fontFamily = 'Arial, Helvetica, sans-serif';
+                if (!p.style.fontSize) p.style.fontSize = '14px';
+                if (!p.style.lineHeight) p.style.lineHeight = '1.55';
+                if (!p.style.marginBottom) p.style.marginBottom = '12px';
+
+                if (!insideStructured && !p.style.textAlign && p.textContent.trim().length > 40) {
+                    p.style.textIndent = '1.5cm';
+                    p.style.textAlign = 'justify';
+                }
+            });
+
+            // Limpa class, contenteditable e data-* preservando atributos SVG (viewBox, d, fill, etc.)
+            doc.querySelectorAll('*').forEach(function(el) {
+                el.removeAttribute('contenteditable');
+                el.removeAttribute('class');
+                Array.from(el.attributes).forEach(function(attr) {
+                    if (attr.name.indexOf('data-') === 0) el.removeAttribute(attr.name);
+                });
+            });
+
+            var sigMode = sigSelect.value || 'damares';
+            var codigoFinal = doc.body.innerHTML.trim();
+            var hasExistingSig = (
+                codigoFinal.indexOf('Diretoria Administrativa e Financeira • Secretaria Municipal de Saúde • (38)') !== -1 ||
+                codigoFinal.indexOf('SS-DAF-CCROP — Coordenadoria de Captação de Recursos e Orçamento Público') !== -1
+            );
+            if (ASSINATURAS[sigMode] && !hasExistingSig) {
+                codigoFinal += '\n' + ASSINATURAS[sigMode];
+            }
+
+            var finalFmt = formatHtml(codigoFinal);
+            outputCode.value = finalFmt;
+            isDirty = false;
+
+            var clsCount = (finalFmt.match(/\bclass\s*=/gi) || []).length;
+            var stlCount = (finalFmt.match(/<style\b/gi) || []).length;
+            var svgCount = (finalFmt.match(/<svg\b/gi) || []).length;
+            validationBadge.textContent = 'Validado 1DOC: ' + clsCount + ' classes · ' + stlCount + ' <style>' + (svgCount ? ' · ' + svgCount + ' <svg>' : '') + ' · ' + finalFmt.length + ' chars';
+
+            if (!silencioso) {
+                outputCode.classList.add('flash-ok');
+                setTimeout(function() { outputCode.classList.remove('flash-ok'); }, 900);
+                mostrarToast('Código 1DOC gerado e validado! Agora clique em Copiar.');
+            }
+        }
+
+        function formatHtml(html) {
+            var formatted = '';
+            html = html.replace(/(>)(<)(\/*)/g, '$1\r\n$2$3');
+            var pad = 0;
+            var lines = html.split('\r\n');
+            for (var i = 0; i < lines.length; i++) {
+                var node = lines[i].trim();
+                if (!node) continue;
+                var indent = 0;
+                if (node.match(/.+<\/\w[^>]*>$/)) {
+                    indent = 0;
+                } else if (node.match(/^<\/\w/)) {
+                    if (pad > 0) pad -= 1;
+                } else if (node.match(/^<\w([^>]*[^\/])?>.*$/) && !node.match(/^<(br|hr|img|input)\b/i)) {
+                    indent = 1;
+                }
+                var padding = '';
+                for (var j = 0; j < pad; j++) padding += '  ';
+                formatted += padding + node + '\r\n';
+                pad += indent;
+            }
+            return formatted.trim();
+        }
+
+        function copiarCodigo() {
+            if (isDirty && editorVisual.textContent.trim()) converterPara1Doc(true);
+            var val = outputCode.value.trim();
+            if (!val) { converterPara1Doc(true); val = outputCode.value.trim(); }
+            if (!val) { mostrarToast('Gere o código primeiro!', true); return; }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(val).then(function() {
+                    mostrarToast('Código copiado! Cole no botão < > do 1DOC.');
+                }, function() { fallbackCopy(); });
+            } else { fallbackCopy(); }
+        }
+
+        function fallbackCopy() {
+            outputCode.select();
+            document.execCommand('copy');
+            mostrarToast('Código copiado! Cole no botão < > do 1DOC.');
+        }
+
+        function openTutorial() { document.getElementById('tutorial-modal').classList.remove('hidden'); }
+        function closeTutorial() { document.getElementById('tutorial-modal').classList.add('hidden'); }
+        document.getElementById('tutorial-modal').addEventListener('click', function(e) { if (e.target === this) closeTutorial(); });
+        document.addEventListener('keydown', function(e) { if (e.key === 'Escape') { closeTutorial(); closeAllMenus(); } });
+
+        var toastTimer = null;
+        function mostrarToast(mensagem, erro) {
+            var toast = document.getElementById('toast');
+            if (toastTimer) clearTimeout(toastTimer);
+            toast.innerText = mensagem;
+            toast.style.borderLeftColor = erro ? '#dc2626' : '#eab338';
+            toast.className = 'show';
+            toastTimer = setTimeout(function() { toast.className = ''; }, 2800);
+        }
+
+        editorVisual.addEventListener('paste', function(e) {
+            e.preventDefault();
+            var clipData = (e.originalEvent || e).clipboardData;
+            var text = clipData.getData('text/html') || clipData.getData('text/plain');
+            document.execCommand('insertHTML', false, text);
+            isDirty = true;
+        });
+
+        editorVisual.addEventListener('input', function() { isDirty = true; saveSelection(); });
+        editorVisual.addEventListener('keyup', function() { saveSelection(); updateToolbarState(); });
+        editorVisual.addEventListener('mouseup', function() { saveSelection(); updateToolbarState(); });
+
+        function updateToolbarState() {
+            toggleBtn('btn-bold', document.queryCommandState('bold'));
+            toggleBtn('btn-italic', document.queryCommandState('italic'));
+            toggleBtn('btn-underline', document.queryCommandState('underline'));
+        }
+
+        function toggleBtn(id, active) {
+            var btn = document.getElementById(id);
+            if (!btn) return;
+            if (active) btn.classList.add('tb-active');
+            else btn.classList.remove('tb-active');
+        }
+
+        function dispararDownloadHtml(conteudoHtml, filename) {
+            var blob = new Blob([conteudoHtml], { type: 'text/html;charset=utf-8' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+        }
+
+        async function baixarVersaoLocal() {
+            var filename = 'ASSISTENTE_1DOC_CCROP_DAMARES.html';
+            try {
+                if (window.location.protocol.indexOf('http') === 0) {
+                    var res = await fetch(window.location.href, { cache: 'no-store' });
+                    if (res.ok) {
+                        var rawHtml = await res.text();
+                        dispararDownloadHtml(rawHtml, filename);
+                        mostrarToast('Assistente baixado como "' + filename + '"! Já pode usar offline.');
+                        return;
+                    }
+                }
+            } catch (e) {}
+
+            // Fallback offline (file://): clona documento e restaura estado inicial limpo
+            var clone = document.documentElement.cloneNode(true);
+            ['#editor-visual', '#header-sips-badge', '#thumb-sips-webp', '#thumb-sips-webp-light', '#thumb-sips-svg', '#thumb-sips-uri', '#thumb-sips-light'].forEach(function(sel) {
+                var el = clone.querySelector(sel);
+                if (el) el.innerHTML = '';
+            });
+            var out = clone.querySelector('#output-code');
+            if (out) { out.value = ''; out.textContent = ''; }
+            var edH = clone.querySelector('#editor-html');
+            if (edH) { edH.value = ''; edH.textContent = ''; }
+            var badge = clone.querySelector('#validation-badge');
+            if (badge) badge.textContent = 'Validado 1DOC: 0 classes · 0 <style> · 0 chars';
+            var toast = clone.querySelector('#toast');
+            if (toast) { toast.className = ''; toast.textContent = ''; }
+            clone.querySelectorAll('.tpl-btn, .extras-menu .menu-opt').forEach(function(b) {
+                b.classList.remove('active-tpl', 'active-opt');
+            });
+            var memBtn = clone.querySelector('#tpl-memorando');
+            if (memBtn) memBtn.classList.add('active-tpl');
+            var sig = clone.querySelector('#sigSelect');
+            if (sig) {
+                Array.from(sig.options).forEach(function(opt) {
+                    if (opt.value === 'damares') opt.setAttribute('selected', 'selected');
+                    else opt.removeAttribute('selected');
+                });
+            }
+            ['extras-menu', 'exec-menu', 'logo-menu', 'tutorial-modal'].forEach(function(id) {
+                var m = clone.querySelector('#' + id);
+                if (m) m.classList.add('hidden');
+            });
+            dispararDownloadHtml('<!DOCTYPE html>\n' + clone.outerHTML, filename);
+            mostrarToast('Cópia offline limpa baixada como "' + filename + '"!');
+        }
+
+        // Inicializa emblemas SIPS da interface/menus e pré-carrega Template 1
+        window.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('header-sips-badge').innerHTML = buildSipsSvg('emblemLight', 28);
+            document.getElementById('thumb-sips-webp').innerHTML = buildSipsSvg('color', 66);
+            document.getElementById('thumb-sips-webp-light').innerHTML = buildSipsSvg('light', 66);
+            document.getElementById('thumb-sips-svg').innerHTML = buildSipsSvg('color', 66);
+            document.getElementById('thumb-sips-uri').innerHTML = buildSipsDataUriImg('color', 66);
+            document.getElementById('thumb-sips-light').innerHTML = buildSipsSvg('light', 66);
+            insertTemplate('memorando');
+        });
+    </script>
+</body>
+</html>
