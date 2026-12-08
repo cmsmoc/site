@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliberação 17/2026 - CMSMOC (Contratação CIMAMS)</title>
+    
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="Deliberação nº 17/2026 - CMS Montes Claros">
+    <meta property="og:description" content="Aprova a contratação do Consórcio Intermunicipal Multifinalitário da Área Mineira da Sudene (CIMAMS) pelo Município de Montes Claros/MG.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logotipo%20CMSMOC%202025%20A8.png">
+
+    <style>
+/* 
+   Design System V1 - Formal (Classic Serif)
+   CMS Montes Claros - Deliberação Oficial Plenária
+   Ano: 2026
+*/
+
+/* --- Fonts & Colors --- */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@600;700&display=swap');
+
+:root {
+    --cms-navy:   #0D2E5A;
+    --cms-blue:   #1B6CB5;
+    --cms-green:  #1E8A4A;
+    --cms-yellow: #F5C400;
+    --cms-white:  #FFFFFF;
+    --cms-off:    #F7F8FA;
+    --cms-ink:    #111827;
+    --cms-muted:  #6B7280;
+    --cms-border: #9CA3AF;
+    
+    --font-serif: 'Lora', Georgia, serif;
+    --font-sans: 'Montserrat', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-serif);
+    background-color: var(--cms-off);
+    color: var(--cms-ink);
+    line-height: 1.7;
+    font-size: 13.5px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: visible;
+}
+
+/* --- Edit Helper Tip-Bar (hidden in print) --- */
+.tip-bar {
+    width: 210mm;
+    background: var(--cms-navy);
+    color: var(--cms-white);
+    padding: 14px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    border-left: 5px solid var(--cms-yellow);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.tip-bar-text {
+    line-height: 1.4;
+}
+.tip-bar-text strong {
+    color: var(--cms-yellow);
+}
+.btn-print {
+    background-color: var(--cms-blue);
+    color: var(--cms-white);
+    border: none;
+    padding: 8px 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    transition: background 0.2s;
+}
+.btn-print:hover {
+    background-color: #155894;
+}
+
+/* --- A4 Page Container --- */
+.a4-page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 25mm 20mm;
+    background-color: var(--cms-white);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border-radius: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Marca d'Água Oficial --- */
+.a4-page::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 140mm;
+    height: 140mm;
+    background-image: url('https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/logline.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.04;
+    z-index: 0;
+    pointer-events: none;
+}
+.a4-page > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- Formal Header System --- */
+.doc-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    border-bottom: 1px double var(--cms-border);
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+.doc-logo img {
+    height: 75px;
+    max-width: 100%;
+    object-fit: contain;
+}
+.doc-header-text h3 {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cms-navy);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+.doc-header-text h4 {
+    font-family: var(--font-serif);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--cms-ink);
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+.doc-header-text h5 {
+    font-family: var(--font-serif);
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--cms-muted);
+    text-transform: uppercase;
+}
+
+/* --- Formal Title --- */
+.doc-title-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.doc-title-main {
+    font-family: var(--font-serif);
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--cms-navy);
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--cms-border);
+    padding-bottom: 6px;
+    display: inline-block;
+}
+
+/* --- Formal Ementa --- */
+.doc-ementa-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+.doc-ementa {
+    width: 52%;
+    font-size: 10px;
+    line-height: 1.5;
+    text-align: justify;
+    padding-left: 15px;
+    border-left: 1px solid var(--cms-border);
+    color: var(--cms-ink);
+    font-style: italic;
+}
+
+/* --- Formal Body --- */
+.doc-body {
+    text-align: justify;
+    font-size: 11.5px;
+    color: var(--cms-ink);
+    flex-grow: 1;
+    font-family: var(--font-serif);
+}
+.doc-body p {
+    margin-bottom: 14px;
+    text-indent: 2.25cm;
+    line-height: 1.65;
+}
+.doc-body strong {
+    font-weight: 700;
+}
+
+.doc-section-title {
+    font-family: var(--font-serif);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--cms-navy);
+    margin-top: 20px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--cms-border);
+    padding-bottom: 4px;
+}
+
+/* --- Bullet & Lists --- */
+.doc-list {
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+/* --- Formal Signatures --- */
+.doc-signatures {
+    margin-top: 45px;
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    page-break-inside: avoid;
+}
+.signature-line {
+    text-align: center;
+    width: 46%;
+}
+.signature-line hr {
+    border: 0;
+    border-top: 0.75px solid var(--cms-border);
+    margin-bottom: 8px;
+}
+.signature-line .name {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 10.5px;
+    color: var(--cms-navy);
+}
+.signature-line .role {
+    font-size: 9px;
+    color: var(--cms-muted);
+}
+
+.doc-date {
+    text-align: right;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    font-size: 11px;
+    color: var(--cms-ink);
+}
+
+/* --- Formal Footer --- */
+.doc-footer-note {
+    margin-top: 35px;
+    border-top: 1px solid var(--cms-border);
+    padding-top: 15px;
+    text-align: center;
+    font-size: 9px;
+    color: var(--cms-muted);
+    page-break-inside: avoid;
+}
+.doc-footer-note .footer-logo {
+    margin-bottom: 8px;
+}
+.doc-footer-note .footer-logo img {
+    height: 55px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* --- Editability Styling --- */
+[contenteditable="true"] {
+    outline: none;
+    transition: background 0.15s, box-shadow 0.15s;
+}
+[contenteditable="true"]:hover {
+    background-color: rgba(0, 0, 0, 0.015);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+[contenteditable="true"]:focus {
+    background-color: rgba(0, 0, 0, 0.03);
+    box-shadow: 0 0 0 1.5px var(--cms-navy);
+}
+
+/* --- Print Styles --- */
+@media print {
+    body {
+        background-color: var(--cms-white);
+        padding: 0;
+        overflow: visible;
+    }
+    .tip-bar {
+        display: none !important;
+    }
+    .a4-page {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 0;
+    }
+    [contenteditable="true"]:hover, [contenteditable="true"]:focus {
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+    @page {
+        size: A4;
+        margin: 18mm 15mm;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Tip Bar (Ocultada na impressão) -->
+    <div class="tip-bar">
+        <div class="tip-bar-text">
+            <strong>💡 Deliberação Oficial (V1 Formal):</strong> 272ª Reunião Extraordinária Plenária. Clique para editar qualquer texto e utilize o botão ao lado para imprimir ou gerar PDF.
+        </div>
+        <button class="btn-print" onclick="window.print()">Imprimir / Gerar PDF</button>
+    </div>
+
+    <!-- Página A4 Oficial -->
+    <div class="a4-page">
+        <!-- Cabeçalho Oficial Centralizado -->
+        <header class="doc-header">
+            <div class="doc-logo">
+                <img src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logotipo%20CMSMOC%202025%20A8.png" alt="Logo CMS-Moc">
+            </div>
+            <div class="doc-header-text">
+                <h3>Conselho Municipal de Saúde - CMS-Moc</h3>
+                <h4>Secretaria Municipal de Saúde</h4>
+                <h5>Prefeitura de Montes Claros/MG</h5>
+            </div>
+        </header>
+
+        <!-- Título do Documento -->
+        <div class="doc-title-container">
+            <h1 class="doc-title-main" contenteditable="true">DELIBERAÇÃO Nº 17, DE 09 DE NOVEMBRO DE 2026</h1>
+        </div>
+
+        <!-- Ementa Formal -->
+        <div class="doc-ementa-container">
+            <div class="doc-ementa" contenteditable="true">
+                Aprova a contratação do Consórcio Intermunicipal Multifinalitário da Área Mineira da Sudene (CIMAMS) pelo Município de Montes Claros/MG, para a prestação de serviços de consultas especializadas e exames complementares com tabela diferenciada, custeados com recursos federais nos termos da Portaria GM/MS Nº 12.116, de 21 de agosto de 2026.
+            </div>
+        </div>
+
+        <!-- Corpo da Deliberação -->
+        <div class="doc-body">
+            <p contenteditable="true">O Conselho Municipal de Saúde de Montes Claros, Estado de Minas Gerais, no uso de suas atribuições legais e regimentais, conferidas pela Lei Federal nº 8.080, de 19 de setembro de 1990, pela Lei Federal nº 8.142, de 28 de dezembro de 1990, pela Lei Municipal nº 4.544, de 11 de setembro de 2012, e em consonância com o Regimento Interno desta Casa;</p>
+            
+            <ul class="doc-list" contenteditable="true" style="list-style-type: none; margin-left: 0; padding: 0;">
+                <li style="margin-bottom: 10px; text-indent: 2.25cm;"><strong>CONSIDERANDO</strong> a Portaria GM/MS nº 12.116, de 21 de agosto de 2026, do Ministério da Saúde, que dispõe sobre a disponibilização de recursos federais destinados ao custeio de procedimentos de consultas especializadas e exames complementares sob tabela diferenciada;</li>
+                <li style="margin-bottom: 10px; text-indent: 2.25cm;"><strong>CONSIDERANDO</strong> a imperiosa necessidade assistencial de redução das filas de espera, ampliação do acesso da população usuária do Sistema Único de Saúde (SUS) e atendimento prioritário das demandas reprimidas no âmbito do Município de Montes Claros/MG;</li>
+                <li style="margin-bottom: 10px; text-indent: 2.25cm;"><strong>CONSIDERANDO</strong> a proposta formal submetida pela Secretaria Municipal de Saúde para contratação do Consórcio Intermunicipal Multifinalitário da Área Mineira da Sudene (CIMAMS) como instrumento de execução de tais ações;</li>
+                <li style="margin-bottom: 10px; text-indent: 2.25cm;"><strong>CONSIDERANDO</strong> a deliberação soberana ocorrida durante a Ducentésima Septuagésima Segunda Reunião Extraordinária Plenária (272ª REP), realizada no dia 09 de novembro de 2026, na qual a matéria foi submetida a debate e regularmente aprovada pelo Plenário deste Conselho, com o registro formal de 01 (uma) abstenção;</li>
+            </ul>
+
+            <div class="doc-section-title" contenteditable="true">DELIBERA:</div>
+            
+            <p contenteditable="true"><strong>Art. 1º</strong> <strong>FICA APROVADA</strong> a contratação do Consórcio Intermunicipal Multifinalitário da Área Mineira da Sudene (CIMAMS) pelo Município de Montes Claros/MG, para a prestação de serviços de consultas especializadas e exames complementares com tabela diferenciada, custeados com recursos federais nos termos da Portaria GM/MS Nº 12.116, de 21 de agosto de 2026.</p>
+            
+            <p contenteditable="true"><strong>Art. 2º</strong> A execução dos serviços contratados, a aplicação dos recursos públicos e a respectiva carteira assistencial deverão observar rigorosamente os critérios de transparência pública, conformidade orçamentária e acompanhamento periódico da taxa de cobertura e redução das demandas reprimidas do município.</p>
+            
+            <p contenteditable="true"><strong>Art. 3º</strong> Esta Deliberação entra em vigor na data de sua aprovação, cabendo sua imediata publicização e homologação pelo gestor do Sistema Único de Saúde local.</p>
+        </div>
+
+        <!-- Data Formal -->
+        <div class="doc-date" contenteditable="true">
+            Montes Claros (MG), 09 de novembro de 2026.
+        </div>
+
+        <!-- Assinaturas Formais -->
+        <div class="doc-signatures">
+            <div class="signature-line">
+                <hr>
+                <div class="name" contenteditable="true">FARLEY SINDEAUX RIBEIRO</div>
+                <div class="role" contenteditable="true">Presidente do Conselho Municipal de Saúde de Montes Claros</div>
+            </div>
+            <div class="signature-line">
+                <hr>
+                <div class="name" contenteditable="true">EDUARDO LUIZ DA SILVA</div>
+                <div class="role" contenteditable="true">Secretário Municipal de Saúde de Montes Claros (Homologação)</div>
+            </div>
+        </div>
+
+        <!-- Rodapé Institucional -->
+        <footer class="doc-footer-note">
+            <div class="footer-logo">
+                <img src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%201.png" alt="Prefeitura e SUS">
+            </div>
+            <div class="footer-text">
+                Av. Governador Magalhães Pinto, nº 4.000, bairro Jaraguá, Montes Claros/MG | CEP: 39401-375<br>
+                Telefone: (38) 2211-4356 | E-mail: cmsmocmg@gmail.com | Portal: www.cmsmoc.com
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>

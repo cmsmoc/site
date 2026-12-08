@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliberação 18/2026 - CMSMOC (PLOA 2027)</title>
+    <meta property="og:title" content="Deliberação nº 18/2026 — CMS Montes Claros">
+    <meta property="og:description" content="Aprova a Proposta Orçamentária para o exercício financeiro de 2027 da Secretaria Municipal de Saúde de Montes Claros (PLOA 2027).">
+    <meta property="og:image" content="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/cms00.png">
+    <link rel="icon" href="https://cmsmoc.github.io/secretariaexecutiva/logo/iconcms512.png">
+
+    <style>
+        /* Design System V1 - Formal (Classic Serif) */
+        @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@600;700;800&display=swap');
+
+        :root {
+            --cms-navy:   #0D2E5A;
+            --cms-blue:   #1B6CB5;
+            --cms-green:  #1E8A4A;
+            --cms-yellow: #F5C400;
+            --cms-white:  #FFFFFF;
+            --cms-off:    #F7F8FA;
+            --cms-ink:    #111827;
+            --cms-muted:  #4B5563;
+            --cms-border: #9CA3AF;
+            
+            --font-serif: 'Lora', Georgia, serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-serif);
+            background-color: var(--cms-off);
+            color: var(--cms-ink);
+            line-height: 1.65;
+            font-size: 13px;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Tip Bar (Oculta na impressão) */
+        .tip-bar {
+            width: 210mm;
+            background: var(--cms-navy);
+            color: var(--cms-white);
+            padding: 12px 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        .tip-bar-text {
+            font-family: var(--font-sans);
+            font-size: 9pt;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tip-bar-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn-action {
+            background: var(--cms-blue);
+            color: white;
+            border: none;
+            padding: 6px 14px;
+            font-family: var(--font-sans);
+            font-size: 8.5pt;
+            font-weight: 700;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-action:hover {
+            background: #155592;
+        }
+
+        .btn-print {
+            background: var(--cms-yellow);
+            color: var(--cms-navy);
+        }
+
+        .btn-print:hover {
+            background: #e0b400;
+        }
+
+        /* Página A4 de Impressão */
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            background: var(--cms-white);
+            padding: 22mm 20mm 20mm 20mm;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .tip-bar {
+                display: none;
+            }
+            .a4-page {
+                box-shadow: none;
+                padding: 18mm 18mm 18mm 18mm;
+                width: 100%;
+                min-height: auto;
+            }
+            @page {
+                size: A4;
+                margin: 0;
+            }
+        }
+
+        /* Cabeçalho */
+        .doc-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--cms-navy);
+            margin-bottom: 18px;
+        }
+
+        .doc-logo img {
+            height: 70px;
+            width: auto;
+        }
+
+        .doc-header-text h3 {
+            font-family: var(--font-sans);
+            font-size: 13pt;
+            font-weight: 800;
+            color: var(--cms-navy);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .doc-header-text h4 {
+            font-family: var(--font-sans);
+            font-size: 10.5pt;
+            font-weight: 700;
+            color: var(--cms-blue);
+        }
+
+        .doc-header-text h5 {
+            font-family: var(--font-serif);
+            font-size: 9.5pt;
+            color: var(--cms-muted);
+            font-style: italic;
+        }
+
+        /* Título e Ementa */
+        .doc-title-container {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .doc-title-main {
+            font-family: var(--font-sans);
+            font-size: 13pt;
+            font-weight: 800;
+            color: var(--cms-navy);
+            letter-spacing: 0.5px;
+        }
+
+        .doc-ementa-container {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+        }
+
+        .doc-ementa {
+            width: 55%;
+            font-size: 9.5pt;
+            line-height: 1.45;
+            text-align: justify;
+            font-style: italic;
+            border-left: 2px solid var(--cms-blue);
+            padding-left: 12px;
+            color: #1f2937;
+        }
+
+        /* Corpo da Deliberação */
+        .doc-body p {
+            text-align: justify;
+            text-indent: 2cm;
+            margin-bottom: 10px;
+            font-size: 10pt;
+        }
+
+        .doc-body ul {
+            list-style: none;
+            margin-bottom: 14px;
+        }
+
+        .doc-body ul li {
+            text-align: justify;
+            text-indent: 2cm;
+            margin-bottom: 8px;
+            font-size: 9.5pt;
+        }
+
+        .doc-delibera-heading {
+            text-align: center;
+            font-family: var(--font-sans);
+            font-size: 11pt;
+            font-weight: 800;
+            color: var(--cms-navy);
+            letter-spacing: 1px;
+            margin: 16px 0 12px 0;
+        }
+
+        /* Artigos */
+        .doc-article {
+            text-align: justify;
+            text-indent: 2cm;
+            margin-bottom: 10px;
+            font-size: 10pt;
+        }
+
+        /* Tabela Orçamentária */
+        .table-container {
+            margin: 12px 0 16px 0;
+            width: 100%;
+        }
+
+        .budget-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 8.5pt;
+            font-family: var(--font-sans);
+        }
+
+        .budget-table th, .budget-table td {
+            border: 1px solid var(--cms-border);
+            padding: 5px 8px;
+            text-align: left;
+        }
+
+        .budget-table th {
+            background-color: #0d2e5a10;
+            color: var(--cms-navy);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .budget-table td.num {
+            text-align: right;
+            font-family: 'Courier New', monospace;
+            font-weight: 600;
+        }
+
+        .budget-table tr.total-row {
+            background-color: #0d2e5a15;
+            font-weight: 800;
+        }
+
+        .budget-table tr.total-row td {
+            color: var(--cms-navy);
+            font-weight: 800;
+        }
+
+        /* Assinaturas */
+        .doc-signatures {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+            align-items: center;
+            page-break-inside: avoid;
+        }
+
+        .sign-block {
+            text-align: center;
+            width: 75%;
+        }
+
+        .sign-line {
+            border-top: 1px solid var(--cms-ink);
+            margin-bottom: 4px;
+        }
+
+        .sign-name {
+            font-family: var(--font-sans);
+            font-size: 9.5pt;
+            font-weight: 700;
+            color: var(--cms-navy);
+        }
+
+        .sign-role {
+            font-family: var(--font-sans);
+            font-size: 8pt;
+            color: var(--cms-muted);
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Tip Bar -->
+    <div class="tip-bar">
+        <div class="tip-bar-text">
+            <span>💡 <strong>Deliberação nº 18/2026:</strong> Pré-pronta para aprovação unânime do PLOA 2027. Todos os campos são editáveis.</span>
+        </div>
+        <div class="tip-bar-actions">
+            <button class="btn-action" onclick="salvarLocal()">Salvar Rascunho</button>
+            <button class="btn-action btn-print" onclick="window.print()">Imprimir / Gerar PDF</button>
+        </div>
+    </div>
+
+    <!-- Página A4 -->
+    <main class="a4-page">
+        <!-- Cabeçalho Oficial -->
+        <header class="doc-header">
+            <div class="doc-logo">
+                <img src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logotipo%20CMSMOC%202025%20A8.png" alt="Logo CMS-Moc">
+            </div>
+            <div class="doc-header-text">
+                <h3>Conselho Municipal de Saúde — CMS-Moc</h3>
+                <h4>Secretaria Municipal de Saúde</h4>
+                <h5>Prefeitura de Montes Claros/MG</h5>
+            </div>
+        </header>
+
+        <!-- Título -->
+        <div class="doc-title-container">
+            <h1 class="doc-title-main" contenteditable="true">DELIBERAÇÃO Nº 18, DE 16 DE NOVEMBRO DE 2026</h1>
+        </div>
+
+        <!-- Ementa -->
+        <div class="doc-ementa-container">
+            <div class="doc-ementa" contenteditable="true">
+                Dispõe sobre a apreciação e aprovação da Proposta Orçamentária para o exercício financeiro de 2027 da Secretaria Municipal de Saúde de Montes Claros (PLOA 2027).
+            </div>
+        </div>
+
+        <!-- Corpo Legal -->
+        <div class="doc-body">
+            <p contenteditable="true">
+                O <strong>CONSELHO MUNICIPAL DE SAÚDE DE MONTES CLAROS – MG (CMSMOC)</strong>, no uso de suas atribuições legais e regimentais que lhe são conferidas pela Lei Federal nº 8.080, de 19 de setembro de 1990, pela Lei Federal nº 8.142, de 28 de dezembro de 1990, pela Lei Complementar Federal nº 141, de 13 de janeiro de 2012, e pela Lei Orgânica do Município de Montes Claros; e
+            </p>
+
+            <ul contenteditable="true">
+                <li><strong>CONSIDERANDO</strong> a apresentação detalhada da proposta orçamentária realizada pela equipe técnica de Planejamento da Secretaria Municipal de Saúde perante o Plenário deste Conselho, na 273ª Reunião Extraordinária Plenária (REP), realizada em 16 de novembro de 2026;</li>
+                <li><strong>CONSIDERANDO</strong> as informações consolidadas no Projeto de Lei Orçamentária Anual (PLOA 2027) e no Quadro de Detalhamento da Despesa (QDD 2027) do Fundo Municipal de Saúde;</li>
+                <li><strong>CONSIDERANDO</strong> a conformidade da previsão com as prioridades e diretrizes fixadas no Plano Municipal de Saúde (PMS) e com as metas da Programação Anual de Saúde (PAS);</li>
+                <li><strong>CONSIDERANDO</strong> a inclusão de dotação específica voltada à garantia de infraestrutura e custeio das atividades do Controle Social no âmbito do Programa 0067;</li>
+                <li><strong>CONSIDERANDO</strong> a manifestação favorável soberana do Plenário, que votou de forma unânime pela aprovação da matéria;</li>
+            </ul>
+
+            <div class="doc-delibera-heading">DELIBERA:</div>
+
+            <div class="doc-article" contenteditable="true">
+                <strong>Art. 1º</strong> Fica <strong>APROVADA POR UNANIMIDADE</strong> a Proposta Orçamentária da Secretaria Municipal de Saúde de Montes Claros para o exercício financeiro de 2027 (PLOA 2027), perfazendo o montante global de <strong>R$ 1.235.453.929,47</strong> (um bilhão, duzentos e trinta e cinco milhões, quatrocentos e cinquenta e três mil, novecentos e vinte e nove reais e quarenta e sete centavos), sendo <strong>R$ 1.135.482.542,22</strong> destinados a Despesas Correntes (Custeio) e <strong>R$ 99.971.387,25</strong> destinados a Despesas de Capital (Investimentos).
+            </div>
+
+            <div class="doc-article" contenteditable="true">
+                <strong>Art. 2º</strong> O orçamento consolidado no Artigo 1º distribui-se entre as subfunções de governo conforme o quadro demonstrativo a seguir:
+            </div>
+
+            <!-- Tabela de Subfunções -->
+            <div class="table-container">
+                <table class="budget-table" contenteditable="true">
+                    <thead>
+                        <tr>
+                            <th>Subfunção de Governo</th>
+                            <th style="text-align: right;">Custeio (R$)</th>
+                            <th style="text-align: right;">Capital (R$)</th>
+                            <th style="text-align: right;">Total Subfunção (R$)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>122 — Administração Geral</strong></td>
+                            <td class="num">19.930.000,00</td>
+                            <td class="num">499.000,00</td>
+                            <td class="num"><strong>20.429.000,00</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>301 — Atenção Básica</strong></td>
+                            <td class="num">205.460.000,00</td>
+                            <td class="num">32.039.000,00</td>
+                            <td class="num"><strong>237.499.000,00</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>302 — Assistência Hospitalar e Ambulatorial</strong></td>
+                            <td class="num">839.390.407,54</td>
+                            <td class="num">65.565.387,25</td>
+                            <td class="num"><strong>904.955.794,79</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>303 — Suporte Profilático e Terapêutico</strong></td>
+                            <td class="num">9.934.000,00</td>
+                            <td class="num">159.000,00</td>
+                            <td class="num"><strong>10.093.000,00</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>304 — Vigilância Sanitária</strong></td>
+                            <td class="num">6.070.000,00</td>
+                            <td class="num">136.000,00</td>
+                            <td class="num"><strong>6.206.000,00</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>305 — Vigilância Epidemiológica</strong></td>
+                            <td class="num">54.698.134,68</td>
+                            <td class="num">1.573.000,00</td>
+                            <td class="num"><strong>56.271.134,68</strong></td>
+                        </tr>
+                        <tr class="total-row">
+                            <td>TOTAL GERAL DA SAÚDE (PLOA 2027)</td>
+                            <td class="num">1.135.482.542,22</td>
+                            <td class="num">99.971.387,25</td>
+                            <td class="num">1.235.453.929,47</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="doc-article" contenteditable="true">
+                <strong>Art. 3º</strong> Destaca-se a alocação de <strong>R$ 83.000,00</strong> (oitenta e três mil reais) no Programa 0067 — Controle Social da Saúde (Projeto/Atividade 2129 e 3001) para custeio, manutenção e estruturação do Conselho Municipal de Saúde.
+            </div>
+
+            <div class="doc-article" contenteditable="true">
+                <strong>Art. 4º</strong> Esta Deliberação entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
+            </div>
+
+            <p style="text-align: right; margin-top: 15px;" contenteditable="true">
+                Montes Claros (MG), 16 de novembro de 2026.
+            </p>
+        </div>
+
+        <!-- Assinaturas -->
+        <footer class="doc-signatures">
+            <div class="sign-block">
+                <div class="sign-line"></div>
+                <div class="sign-name" contenteditable="true">FARLEY SINDEAUX RIBEIRO</div>
+                <div class="sign-role">Presidente do Conselho Municipal de Saúde</div>
+            </div>
+
+            <div class="sign-block">
+                <div class="sign-line"></div>
+                <div class="sign-name" contenteditable="true">JOEL FRANCISCO BORGES</div>
+                <div class="sign-role">Vice-Presidente do Conselho Municipal de Saúde</div>
+            </div>
+
+            <div class="sign-block">
+                <div class="sign-line"></div>
+                <div class="sign-name" contenteditable="true">ALEXANDRE DOURADO PEREIRA DE SOUZA</div>
+                <div class="sign-role">Secretário Executivo do CMSMOC</div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        function salvarLocal() {
+            localStorage.setItem('deliberacao_18_2026_html', document.querySelector('.a4-page').innerHTML);
+            alert('Rascunho salvo com sucesso no navegador!');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const saved = localStorage.getItem('deliberacao_18_2026_html');
+            if (saved && confirm('Deseja restaurar as edições salvas anteriormente nesta Deliberação?')) {
+                document.querySelector('.a4-page').innerHTML = saved;
+            }
+        });
+    </script>
+</body>
+</html>

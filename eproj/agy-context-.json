@@ -13,7 +13,13 @@
       "autor": "Antigravity",
       "acao": "Criacao de consolidado-v2.html",
       "detalhes": "Criacao da versao v2 do design consolidado baseada em catalogo-projetos-cmsmoc.html. Mantida a versao v1 (consolidado.html) intacta. Implementada interface minimalista com stripe tricolor, sticky appbar, chips de grupos com contadores, dialog nativo com 5 abas, navegacao por teclado/hash e modal de governanca/riscos para as 44 iniciativas."
+    },
+    {
+      "timestamp": "2026-11-19T02:52:58.624970",
+      "autor": "Antigravity",
+      "acao": "Revisao institucional e purga de itens pessoais",
+      "detalhes": "Remocao de todas as 9 iniciativas pessoais/comerciais (Promptologia, Dani Doces, Ebooks, LinkedIn, Juros Compostos, etc.) de consolidado-v2.html e consolidado.html. O catalogo agora conta com exatamente 35 iniciativas estritamente voltadas para a Administracao Publica, Controle Social (CMSMOC) e Gestao do SUS (SMS Montes Claros), alinhadas 100% a Portaria SMS nº 28/2026 (EPROJ)."
     }
   ],
-  "last_updated": "2026-11-18T13:33:41.512286"
+  "last_updated": "2026-11-19T02:52:58.624970"
 }

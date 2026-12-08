@@ -1,5 +1,6 @@
 {
   "change_log": [
+    "2026-11-19: Publicação do novo portal de Deliberações Plenárias Oficiais em site/deliberacoes.html e site/deliberacoes/index.html consolidando os 18 atos de 2026 (01 a 18) em blocos maiores com identificação da reunião (REP/ROP), data, preâmbulo legal completo, resumo executivo, busca instantânea e botões para arquivos oficiais. Inclusão dos documentos 11 a 18 em site/deliberacoes/, thumbnails WebP/JPG para WhatsApp e atualização da navegação no menu superior simples e no Acesso Rápido de site/index.html.",
     "2026-11-18: Desativação provisória da interface pública de /atas/index.html (renomeada com segurança para site/atas/index_em_revisao.html para continuidade dos trabalhos de revisão). Criação de novo index.html provisório com design institucional CMSMOC comunicando a reformulação final e direcionando consultas ao acervo histórico provisório no Canva (https://conselhomunicipaldesaudemoc.my.canva.site/).",
     "2026-11-17: Criação do portal consolidado EPROJ em site/eproj/index.html (Portaria SMS 28/2026), integrando catálogo navegável com busca dinâmica de 18 iniciativas, fichas de devolutiva prontas para submissão (PRJ-009, PRJ-010 e PRJ-012 com botão de cópia rápida), estudo de posicionamento profissional do 'Analista-Construtor', roadmap de 30/60/90 dias e manifesto de auditoria. Geração de thumbnails WebP e JPG para WhatsApp/OpenGraph e aplicação rigorosa do design system oficial CMSMOC (cmsmoc-tokens.json e diretrizes Impeccable).",
     "2026-09-17: AtualizaÃ§Ã£o das tags og:image das pÃ¡ginas /iadados, /formacaoregimento e /instrumentosdegestao para usar URLs absolutas, geraÃ§Ã£o de thumbnails webp e jpg (para WhatsApp), e criaÃ§Ã£o de um novo Hub Educacional em /oficinas centralizando o acesso Ã s capacitaÃ§Ãµes.",
@@ -74,6 +75,24 @@
       "autor": "Antigravity",
       "acao": "Publicacao da Convocacao Hibrida CISTT no portal",
       "detalhes": "Atualizacao dos destaques e pop-up em dados_reuniao.json para a Reuniao Hibrida da CISTT (23/11/2026 as 14h no CEREST Regional e online via www.cmsmoc.com), criacao da pagina de convocacao/card site/cistt.html com OpenGraph e geracao de thumb_cistt.webp."
+    },
+    {
+      "timestamp": "2026-11-19T02:52:58.624970",
+      "autor": "Antigravity",
+      "acao": "Revisao institucional e purga de itens pessoais",
+      "detalhes": "Remocao de todas as 9 iniciativas pessoais/comerciais (Promptologia, Dani Doces, Ebooks, LinkedIn, Juros Compostos, etc.) de consolidado-v2.html e consolidado.html. O catalogo agora conta com exatamente 35 iniciativas estritamente voltadas para a Administracao Publica, Controle Social (CMSMOC) e Gestao do SUS (SMS Montes Claros), alinhadas 100% a Portaria SMS nº 28/2026 (EPROJ)."
+    },
+    {
+      "timestamp": "2026-11-23T12:40:00",
+      "autor": "Antigravity",
+      "acao": "Atualizacao de data da Reuniao da CISTT para 24/11",
+      "detalhes": "Atualizacao de dados_reuniao.json (pop-up, destaques de topo e agenda para 24/11/2026 as 14h), atualizacao de cistt.html e adicao do template de email cistt_email.html."
+    },
+    {
+      "timestamp": "2026-12-08T16:06:00",
+      "autor": "Antigravity",
+      "acao": "Atualizacao do banner e pop-up para 472ª Reuniao Ordinaria - SESSAO DE HOMENAGENS",
+      "detalhes": "Atualizacao de data/dados_reuniao.json (configs e destaques do carrossel de topo) e do fallback estatico do pop-up em index.html para exibir a 472ª Reuniao Ordinaria - SESSAO DE HOMENAGENS."
     }
   ],
   "planejamento_estrategico_2026": {
@@ -85,5 +104,5 @@
     ],
     "agente_portafolio": "AtivaÃ§Ã£o do LinkedIn Curator salvando assets documentados na pasta C:\\Alx\\linkedin\\ com post, estudo de caso (DSR), pitch deck e imagens criativas."
   },
-  "last_updated": "2026-11-18T13:33:41.512286"
+  "last_updated": "2026-11-19T04:35:08.630460"
 }

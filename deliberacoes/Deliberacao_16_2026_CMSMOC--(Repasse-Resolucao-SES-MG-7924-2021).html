@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliberação 16/2026 - CMSMOC (Repasse Resolução SES/MG nº 7.924/2021)</title>
+    
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="Deliberação nº 16/2026 - CMS Montes Claros">
+    <meta property="og:description" content="Aprova a proposta de repasse dos recursos referentes à Resolução SES/MG nº 7.924/2021, prorrogada pela Resolução SES/MG nº 11.604/2026.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logotipo%20CMSMOC%202025%20A8.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+/* 
+   Design System V1 - Formal (Classic Serif)
+   CMS Montes Claros - Deliberação Oficial Plenária (Página Única A4 Calibrada)
+   Ano: 2026
+*/
+
+:root {
+    --cms-navy:   #0D2E5A;
+    --cms-blue:   #1B6CB5;
+    --cms-green:  #1E8A4A;
+    --cms-yellow: #F5C400;
+    --cms-white:  #FFFFFF;
+    --cms-off:    #F7F8FA;
+    --cms-ink:    #111827;
+    --cms-muted:  #4B5563;
+    --cms-border: #9CA3AF;
+    
+    --font-serif: 'Lora', Georgia, serif;
+    --font-sans:  'Montserrat', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-serif);
+    background-color: var(--cms-off);
+    color: var(--cms-ink);
+    line-height: 1.45;
+    font-size: 10pt;
+    padding: 30px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* --- Edit Helper Tip-Bar (hidden in print) --- */
+.tip-bar {
+    width: 210mm;
+    background: var(--cms-navy);
+    color: var(--cms-white);
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    border-left: 5px solid var(--cms-yellow);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.tip-bar-text {
+    line-height: 1.4;
+}
+.tip-bar-text strong {
+    color: var(--cms-yellow);
+}
+.btn-print {
+    background-color: var(--cms-blue);
+    color: var(--cms-white);
+    border: none;
+    padding: 7px 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    transition: background 0.2s;
+}
+.btn-print:hover {
+    background-color: #155894;
+}
+
+/* --- A4 Page Container (Exatamente 1 Página 210mm x 297mm) --- */
+.a4-page {
+    width: 210mm;
+    height: 297mm;
+    max-height: 297mm;
+    padding: 12mm 18mm 10mm 18mm;
+    background-color: var(--cms-white);
+    box-shadow: 0 4px 25px rgba(0,0,0,0.09);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* --- Marca d'água Oficial Sutil --- */
+.a4-page::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 125mm;
+    height: 125mm;
+    background-image: url('https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/logline.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.04;
+    z-index: 0;
+    pointer-events: none;
+}
+.a4-page > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- Formal Header System --- */
+.doc-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 3px;
+    border-bottom: 1px double var(--cms-border);
+    padding-bottom: 7px;
+    margin-bottom: 11px;
+}
+.doc-logo img {
+    height: 58px;
+    max-width: 100%;
+    object-fit: contain;
+}
+.doc-header-text h3 {
+    font-family: var(--font-serif);
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--cms-navy);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1px;
+}
+.doc-header-text h4 {
+    font-family: var(--font-serif);
+    font-size: 9pt;
+    font-weight: 600;
+    color: var(--cms-ink);
+    text-transform: uppercase;
+    margin-bottom: 1px;
+}
+.doc-header-text h5 {
+    font-family: var(--font-serif);
+    font-size: 8pt;
+    font-weight: 400;
+    color: var(--cms-muted);
+    text-transform: uppercase;
+}
+
+/* --- Formal Title --- */
+.doc-title-container {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.doc-title-main {
+    font-family: var(--font-serif);
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: var(--cms-navy);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--cms-border);
+    padding-bottom: 3px;
+    display: inline-block;
+}
+
+/* --- Formal Ementa --- */
+.doc-ementa-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 11px;
+}
+.doc-ementa {
+    width: 52%;
+    font-size: 8.8pt;
+    line-height: 1.35;
+    text-align: justify;
+    padding-left: 12px;
+    border-left: 1px solid var(--cms-border);
+    color: var(--cms-ink);
+    font-style: italic;
+}
+
+/* --- Formal Body --- */
+.doc-body {
+    text-align: justify;
+    font-size: 9.8pt;
+    color: var(--cms-ink);
+    line-height: 1.42;
+}
+.doc-body p {
+    margin-bottom: 6px;
+    text-indent: 1.8cm;
+}
+.doc-body strong {
+    font-weight: 700;
+}
+
+.doc-list {
+    list-style-type: none;
+    margin-left: 0;
+    padding: 0;
+    margin-bottom: 7px;
+}
+.doc-list li {
+    margin-bottom: 5px;
+    text-indent: 1.8cm;
+    line-height: 1.38;
+}
+
+.doc-section-title {
+    font-family: var(--font-serif);
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: var(--cms-navy);
+    margin-top: 8px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--cms-border);
+    padding-bottom: 2px;
+}
+
+/* --- Data Formal --- */
+.doc-date {
+    text-align: right;
+    margin-top: 9px;
+    margin-bottom: 16px;
+    font-size: 9.5pt;
+    color: var(--cms-ink);
+}
+
+/* --- Formal Signatures --- */
+.doc-signatures {
+    margin-top: 16px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+.signature-line {
+    text-align: center;
+    width: 46%;
+}
+.signature-line hr {
+    border: 0;
+    border-top: 0.75px solid var(--cms-border);
+    margin-bottom: 5px;
+}
+.signature-line .name {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 9.2pt;
+    color: var(--cms-navy);
+}
+.signature-line .role {
+    font-size: 8.2pt;
+    color: var(--cms-muted);
+}
+
+/* --- Formal Footer --- */
+.doc-footer-note {
+    margin-top: auto;
+    border-top: 1px solid var(--cms-border);
+    padding-top: 5px;
+    text-align: center;
+    font-size: 7.5pt;
+    color: var(--cms-muted);
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+.doc-footer-note .footer-logo {
+    margin-bottom: 3px;
+}
+.doc-footer-note .footer-logo img {
+    height: 38px;
+    max-width: 100%;
+    object-fit: contain;
+}
+.doc-footer-note .footer-text {
+    line-height: 1.3;
+}
+
+/* --- Editability Styling --- */
+[contenteditable="true"] {
+    outline: none;
+    transition: background 0.15s, box-shadow 0.15s;
+}
+[contenteditable="true"]:hover {
+    background-color: rgba(0, 0, 0, 0.015);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+[contenteditable="true"]:focus {
+    background-color: rgba(0, 0, 0, 0.025);
+    box-shadow: 0 0 0 1px var(--cms-navy);
+}
+
+/* --- Print Styles Rigorosos para Página Única --- */
+@page {
+    size: A4 portrait;
+    margin: 0;
+}
+
+@media print {
+    html, body {
+        width: 210mm !important;
+        height: 297mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    .tip-bar {
+        display: none !important;
+    }
+    .a4-page {
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        margin: 0 !important;
+        padding: 12mm 18mm 10mm 18mm !important;
+        width: 210mm !important;
+        height: 297mm !important;
+        max-height: 297mm !important;
+        page-break-before: avoid !important;
+        page-break-after: avoid !important;
+        break-before: avoid !important;
+        break-after: avoid !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+    [contenteditable="true"]:hover, [contenteditable="true"]:focus {
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- Tip Bar (Ocultada na impressão) -->
+    <div class="tip-bar">
+        <div class="tip-bar-text">
+            <strong>💡 Deliberação Oficial (V1 Formal - Página Única):</strong> Deliberação nº 16/2026. Clique para editar se necessário e clique em Imprimir / Salvar em PDF.
+        </div>
+        <button class="btn-print" onclick="window.print()">Imprimir / Gerar PDF</button>
+    </div>
+
+    <!-- Página A4 Oficial (Página Única) -->
+    <div class="a4-page">
+        <!-- Cabeçalho Oficial Centralizado -->
+        <header class="doc-header">
+            <div class="doc-logo">
+                <img src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Logotipo%20CMSMOC%202025%20A8.png" alt="Logo CMS-Moc">
+            </div>
+            <div class="doc-header-text">
+                <h3>Conselho Municipal de Saúde - CMS-Moc</h3>
+                <h4>Secretaria Municipal de Saúde</h4>
+                <h5>Prefeitura de Montes Claros/MG</h5>
+            </div>
+        </header>
+
+        <!-- Título do Documento -->
+        <div class="doc-title-container">
+            <h1 class="doc-title-main" contenteditable="true">DELIBERAÇÃO Nº 16, DE 09 DE OUTUBRO DE 2026</h1>
+        </div>
+
+        <!-- Ementa Formal -->
+        <div class="doc-ementa-container">
+            <div class="doc-ementa" contenteditable="true">
+                Aprova a proposta de repasse dos recursos referentes à Resolução SES/MG nº 7.924/2021, prorrogada pela Resolução SES/MG nº 11.604/2026.
+            </div>
+        </div>
+
+        <!-- Corpo da Deliberação -->
+        <div class="doc-body">
+            <p contenteditable="true">O Conselho Municipal de Saúde de Montes Claros, Estado de Minas Gerais, no uso de suas atribuições legais e regimentais, e considerando as competências estabelecidas pela Lei Federal nº 8.080, de 19 de setembro de 1990, pela Lei Federal nº 8.142, de 28 de dezembro de 1990, e demais disposições aplicáveis;</p>
+            
+            <ul class="doc-list" contenteditable="true">
+                <li><strong>CONSIDERANDO</strong> a Resolução SES/MG nº 7.924/2021, que estabelece as disposições relativas ao recurso objeto da presente deliberação;</li>
+                <li><strong>CONSIDERANDO</strong> a Resolução SES/MG nº 11.604/2026, que prorrogou a vigência da Resolução SES/MG nº 7.924/2021;</li>
+                <li><strong>CONSIDERANDO</strong> a proposta de repasse dos recursos vinculados às referidas resoluções, submetida à apreciação do Conselho Municipal de Saúde;</li>
+                <li><strong>CONSIDERANDO</strong> a aprovação unânime da matéria, em caráter ad referendum, conforme os procedimentos regimentais aplicáveis;</li>
+            </ul>
+
+            <div class="doc-section-title" contenteditable="true">DELIBERA:</div>
+            
+            <p contenteditable="true"><strong>Art. 1º</strong> Fica aprovada, por unanimidade, ad referendum do Conselho Municipal de Saúde de Montes Claros, a Proposta de Repasse do Recurso da Resolução SES/MG nº 7.924/2021, prorrogada pela Resolução SES/MG nº 11.604/2026.</p>
+            
+            <p contenteditable="true"><strong>Art. 2º</strong> A execução do repasse deverá observar as disposições, as finalidades, os critérios e as demais condições estabelecidas nas resoluções estaduais pertinentes, bem como a legislação aplicável.</p>
+            
+            <p contenteditable="true"><strong>Art. 3º</strong> Esta Deliberação entra em vigor na data de sua aprovação.</p>
+        </div>
+
+        <!-- Data Formal -->
+        <div class="doc-date" contenteditable="true">
+            Montes Claros (MG), 09 de outubro de 2026.
+        </div>
+
+        <!-- Assinaturas Formais -->
+        <div class="doc-signatures">
+            <div class="signature-line">
+                <hr>
+                <div class="name" contenteditable="true">FARLEY SINDEAUX RIBEIRO</div>
+                <div class="role" contenteditable="true">Presidente do Conselho Municipal de Saúde de Montes Claros</div>
+            </div>
+            <div class="signature-line">
+                <hr>
+                <div class="name" contenteditable="true">EDUARDO LUIZ DA SILVA</div>
+                <div class="role" contenteditable="true">Secretário Municipal de Saúde de Montes Claros (Homologação)</div>
+            </div>
+        </div>
+
+        <!-- Rodapé Institucional -->
+        <footer class="doc-footer-note">
+            <div class="footer-logo">
+                <img src="https://raw.githubusercontent.com/cmsmoc/secretariaexecutiva/main/logo/Prefeitura%20-%20Logo%20Governo%20+%20Slogan%20+%20Secretarias%20-%201.png" alt="Prefeitura e SUS">
+            </div>
+            <div class="footer-text">
+                Av. Governador Magalhães Pinto, nº 4.000, bairro Jaraguá, Montes Claros/MG | CEP: 39401-375<br>
+                Telefone: (38) 2211-4356 | E-mail: cmsmocmg@gmail.com | Portal: www.cmsmoc.com
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
