@@ -1,31 +1,34 @@
 {
   "configs": {
-    "CHAVE": "VALOR",
+    "PARÂMETRO / CHAVE": "VALOR CONFIGURADO",
+    "#ERROR!": "",
+    "TITULO": "472ª Reunião Ordinária do CMSMOC - Dezembro/2026",
+    "LABEL_TOPO": "Conselho Municipal de Saúde de Montes Claros",
+    "DATA_REUNIAO": "11 de dezembro de 2026",
+    "HORA_REUNIAO": "1899-12-30T17:06:28.000Z",
+    "LOCAL_REUNIAO": "Câmara Municipal de Montes Claros (Rua Urbino Viana, 600, Vila Guilhermina)",
+    "PAUTA": "Sessão de homenagens da Associação Fórum Macro-Norte Multifinalitário dos Conselhos Municipais de Saúde e Conselhos de Direito",
+    "DATA_ASSINATURA": "11 de dezembro de 2026",
+    "QUANDO_ONDE": "<b>11 de Dezembro de 2026</b><br>Sexta-feira<br>Montes Claros/MG",
     "STATUS_SISTEMA": "ATIVO",
     "MODO": 1,
-    "TITULO": "472ª Reunião Ordinária - SESSÃO DE HOMENAGENS",
-    "LABEL_TOPO": "CONSELHO MUNICIPAL DE SAÚDE DE MONTES CLAROS",
-    "DESCRICAO": "472ª Reunião Ordinária do CMS Montes Claros — Sessão de Homenagens.",
-    "PAUTA": "Sessão de Homenagens da 472ª Reunião Ordinária do Conselho Municipal de Saúde.",
-    "QUANDO_ONDE": "<b>472ª Reunião Ordinária</b><br>Sessão de Homenagens &bull; CMS Montes Claros",
-    "DATA_REUNIAO": "Dezembro de 2026",
-    "HORA_REUNIAO": "",
-    "LOCAL_REUNIAO": "CMS Montes Claros",
-    "DATA_ASSINATURA": "Dezembro de 2026",
-    "EXIBIR_AVISO": "Acompanhe os detalhes da 472ª Reunião Ordinária — Sessão de Homenagens e assine a lista de presença virtual.",
+    "EXIBIR_AVISO": "NÃO",
     "AVISO_GLOBAL": "",
     "POPUP_ATIVO": "SIM",
-    "POPUP_TAG": "Convocação Oficial • 472ª Reunião Ordinária",
-    "POPUP_TITULO": "472ª Reunião Ordinária - SESSÃO DE HOMENAGENS",
-    "POPUP_QUANDO": "CMS Montes Claros • Sessão de Homenagens",
-    "POPUP_PAUTA": "Sessão de Homenagens da 472ª Reunião Ordinária do Conselho Municipal de Saúde.",
-    "POPUP_INSTRUCOES": "Participe da Sessão de Homenagens e registre sua participação na lista de presença oficial.",
-    "POPUP_LINK_MEET": "reuniao.html",
-    "POPUP_BTN_MEET_TEXT": "Acessar Página da Reunião",
-    "POPUP_LINK_PRESENCA": "reuniao.html",
-    "POPUP_BTN_PRESENCA_TEXT": "Assinar Lista de Presença",
-    "DESTAQUES_TOPO_ATIVO": "SIM"
+    "POPUP_TAG": "Convocação Oficial • ",
+    "POPUP_TITULO": "472ª Reunião Ordinária do CMSMOC - Dezembro/2026",
+    "POPUP_QUANDO": "📅 11 de Dezembro de 2026 • 14h • 🌐 Câmara Municipal de Montes Claros",
+    "POPUP_PAUTA": "Sessão de homenagens da Associação Fórum Macro-Norte Multifinalitário dos Conselhos Municipais de Saúde e Conselhos de Direito",
+    "POPUP_INSTRUCOES": "",
+    "POPUP_LINK_MEET": "",
+    "POPUP_BTN_MEET_TEXT": "",
+    "POPUP_LINK_PRESENCA": "https://www.cmsmoc.com/reuniao",
+    "POPUP_BTN_PRESENCA_TEXT": "ASSINAR LISTA DE PRESENÇA",
+    "POPUP_EXIBIR_PUSH": "SIM",
+    "DESTAQUES_TOPO_ATIVO": "SIM",
+    "TEMPLATE_EMAIL_CORPO": "<p>Prezado(a) {{NOME}},<br>Segue em anexo a declaração de participação na {{TITULO}}.</p>"
   },
+  "destaques": [],
   "conselheiros": [
     {
       "id": 1,
@@ -476,34 +479,5 @@
       "nome": "Valdemar Rodrigues dos Anjos"
     }
   ],
-  "lista": [],
-  "destaques": [
-    {
-      "id": "destaque-1",
-      "tag": "472ª REUNIÃO ORDINÁRIA",
-      "titulo": "472ª REUNIÃO ORDINÁRIA - SESSÃO DE HOMENAGENS",
-      "subtitulo": "Conselho Municipal de Saúde de Montes Claros",
-      "descricao": "Sessão de Homenagens da 472ª Reunião Ordinária do CMS Montes Claros.",
-      "link": "reuniao.html",
-      "link_texto": "Acessar Reunião / Presença",
-      "cor": "amarelo",
-      "destino": [
-        "topo",
-        "popup_index"
-      ]
-    },
-    {
-      "id": "destaque-2",
-      "tag": "LISTA DE PRESENÇA",
-      "titulo": "REGISTRO DE PRESENÇA VIRTUAL",
-      "subtitulo": "Conselheiros e Visitantes",
-      "descricao": "Acesse o portal de presença oficial para registrar sua participação na 472ª Reunião Ordinária.",
-      "link": "reuniao.html",
-      "link_texto": "Assinar Lista de Presença",
-      "cor": "verde",
-      "destino": [
-        "topo"
-      ]
-    }
-  ]
+  "lista": []
 }
