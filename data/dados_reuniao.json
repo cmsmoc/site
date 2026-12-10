@@ -2,7 +2,7 @@
   "configs": {
     "PARÂMETRO / CHAVE": "VALOR CONFIGURADO",
     "#ERROR!": "",
-    "TITULO": "472ª Reunião Ordinária do CMSMOC - Dezembro/2026",
+    "TITULO": "274ª Reunião Extraordinária do CMSMOC - Dezembro/2026",
     "LABEL_TOPO": "Conselho Municipal de Saúde de Montes Claros",
     "DATA_REUNIAO": "11 de dezembro de 2026",
     "HORA_REUNIAO": "1899-12-30T17:06:28.000Z",
@@ -16,7 +16,7 @@
     "AVISO_GLOBAL": "",
     "POPUP_ATIVO": "SIM",
     "POPUP_TAG": "Convocação Oficial • ",
-    "POPUP_TITULO": "472ª Reunião Ordinária do CMSMOC - Dezembro/2026",
+    "POPUP_TITULO": "274ª Reunião Extraordinária do CMSMOC - Dezembro/2026",
     "POPUP_QUANDO": "📅 11 de Dezembro de 2026 • 14h • 🌐 Câmara Municipal de Montes Claros",
     "POPUP_PAUTA": "Sessão de homenagens da Associação Fórum Macro-Norte Multifinalitário dos Conselhos Municipais de Saúde e Conselhos de Direito",
     "POPUP_INSTRUCOES": "Aberta ao público. Registre sua participação na lista de presença.",
@@ -479,5 +479,22 @@
       "nome": "Valdemar Rodrigues dos Anjos"
     }
   ],
-  "lista": []
+  "lista": [
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "MÁRCIO CARDOSO SILVA",
+      "id": 61,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "EMANUELA TOMAS DA SILVA CONCEIÇÃO",
+      "id": 3,
+      "registro": "AUSÊNCIA",
+      "link_declaracao": ""
+    }
+  ]
 }
