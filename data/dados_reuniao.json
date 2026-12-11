@@ -1,7 +1,6 @@
 {
   "configs": {
-    "PARÂMETRO / CHAVE": "VALOR CONFIGURADO",
-    "#ERROR!": "",
+    "1": "VALOR CONFIGURADO",
     "TITULO": "274ª Reunião Extraordinária do CMSMOC - Dezembro/2026",
     "LABEL_TOPO": "Conselho Municipal de Saúde de Montes Claros",
     "DATA_REUNIAO": "11 de dezembro de 2026",
@@ -483,6 +482,46 @@
     {
       "tipo_usuario": "CONSELHEIRO",
       "cargo_setor": "Titular",
+      "nome": "EMANUELA TOMAS DA SILVA CONCEIÇÃO",
+      "id": 3,
+      "registro": "AUSÊNCIA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Suplente",
+      "nome": "ANA MARCIA DE SOUZA ALMEIDA",
+      "id": 56,
+      "registro": "AUSÊNCIA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "NÚBIA CARNEIRO GUIMARÃES",
+      "id": 51,
+      "registro": "AUSÊNCIA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "ROBERTA CUNHA MOTA SANTOS",
+      "id": 9,
+      "registro": "AUSÊNCIA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "RANIELSON ALVES FERREIRA",
+      "id": 23,
+      "registro": "AUSÊNCIA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
       "nome": "MÁRCIO CARDOSO SILVA",
       "id": 61,
       "registro": "PRESENÇA",
@@ -491,9 +530,81 @@
     {
       "tipo_usuario": "CONSELHEIRO",
       "cargo_setor": "Titular",
-      "nome": "EMANUELA TOMAS DA SILVA CONCEIÇÃO",
-      "id": 3,
-      "registro": "AUSÊNCIA",
+      "nome": "MARILDA BATISTA DA SILVA",
+      "id": 13,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "JOEL FRANCISCO BORGES",
+      "id": 1,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "SHEILLA SILVA MENDES",
+      "id": 33,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "FERNANDO ANTÔNIO DIAS DE ANDRADE",
+      "id": 17,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "FARLEY SINDEAUX RIBEIRO",
+      "id": 15,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "DANIELLE SANTOS SOUSA",
+      "id": 5,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "FERNANDA FAGUNDES AZEVEDO",
+      "id": 37,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "EDMILSON ALVES DA SILVA",
+      "id": 45,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Titular",
+      "nome": "EDINÉ SILVA SOARES",
+      "id": 43,
+      "registro": "PRESENÇA",
+      "link_declaracao": ""
+    },
+    {
+      "tipo_usuario": "CONSELHEIRO",
+      "cargo_setor": "Suplente",
+      "nome": "RICARDO SOARES DE OLIVEIRA",
+      "id": 38,
+      "registro": "PRESENÇA",
       "link_declaracao": ""
     }
   ]
